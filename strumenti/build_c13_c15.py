@@ -1,4 +1,4 @@
-# Post e stories dal 28/11 al 1/12/2026 (C13–C15, G13–G15): nuovo piano editoriale
+# Post e stories dal 28/11 al 1/12/2026 (C13–C15, G13–G15). L'esonero è solo di Analisi 1 (27/11).: nuovo piano editoriale
 # deciso il 27/11 sera. Materie prioritarie: Informatica per l'ingegneria, poi Analisi 1, poi Fisica 1.
 # Il programma di Informatica per l'ingegneria cambia da docente a docente (anche il linguaggio):
 # solo concetti validi per ogni corso di programmazione, niente sintassi di un linguaggio preciso.
@@ -76,7 +76,7 @@ def eso_cover():
     inner = f"""{top_bar('1/6', 'blue')}
 <div style="position:absolute;right:-70px;bottom:-80px;opacity:.13;transform:rotate(-10deg)">{icon('calendar', 640, '#FFFFFF', 1.6)}</div>
 <div style="position:absolute;left:80px;right:80px;top:220px;display:flex;flex-direction:column">
-  <span class="pill on-blue" style="align-self:flex-start">Informatica e Analisi 1</span>
+  <span class="pill on-blue" style="align-self:flex-start">Esonero di Analisi 1</span>
   <div class="display" style="font-size:132px;margin-top:50px">Esonero fatto.<br>E {hl('adesso')}?</div>
   <div class="body" style="margin-top:56px;max-width:860px;color:rgba(255,255,255,.92)">Mentre aspetti il voto, ecco come usare questi giorni.</div>
 </div>
@@ -113,8 +113,8 @@ def c14():
         ("C14_esonero_5", eso_passo(5, 'Quando esce il voto', 'Guarda la', 'correzione',
                                     "Capire l'errore vale più del voto.",
                                     "Se c'è la visione della prova, vai. Segna ogni errore e rifai quell'esercizio a casa.")),
-        ("C14_esonero_6", cta_blu('6/6', 'Informatica e Analisi 1', f"Riparti con<br>un {hl('tutor')}",
-                                  "Prenota una lezione con chi quell'esame l'ha già passato. Individuale, online o in presenza.",
+        ("C14_esonero_6", cta_blu('6/6', 'Esonero di Analisi 1', f"Riparti con<br>un {hl('tutor')}",
+                                  "Prenota una lezione con chi Analisi 1 l'ha già passata. Individuale, online o in presenza.",
                                   "Mandalo a chi ha fatto l'esonero con te")),
     ]
 
@@ -179,7 +179,7 @@ STORIES = {
     # 30/11 · C14 Esonero
     'G14_story_1': lambda: carta('Esonero fatto?', f"Scrivi dove ti<br>sei {hl('bloccato')}", scheda("annota quali esercizi c'erano e in quale passaggio ti sei fermato, finché te lo ricordi. È la tua lista di ripasso.", 56) + tessera(icon('book', 150, '#fff', 1.8), 90), size=108),
     'G14_story_2': lambda: carta('Mentre aspetti il voto', f"Tre cose<br>da {hl('fare')}", elenco(['Rifai gli esercizi in cui ti sei bloccato', 'Porta avanti il resto del programma', "Se c'è la visione della prova, vai"], "Il resto è nel nuovo post."), size=116),
-    'G14_story_3': lambda: blu('Informatica e Analisi 1', f"Riparti con<br>un {hl('tutor')}", "Prenota una lezione con chi l'esame l'ha già passato.", url_pill(1180), size=124),
+    'G14_story_3': lambda: blu('Esonero di Analisi 1', f"Riparti con<br>un {hl('tutor')}", "Prenota un tutor che Analisi 1 l'ha già passata.", url_pill(1180), size=124),
     # 1/12 · C15 Informatica, 5 errori
     'G15_story_1': lambda: carta('Errore n. 2', f"Il ciclo sbaglia<br>di {hl('uno')}", scheda("controlla il primo e l'ultimo giro: l'indice parte e arriva dove deve?", 56) + tessera(CICLO, 90), size=112),
     'G15_story_2': lambda: carta('Prima di consegnare', f"Il controllo<br>{hl('finale')}", elenco(['Variabili inizializzate', "Cicli controllati al primo e all'ultimo giro", 'Provato con zero, negativi e un solo elemento'], "Gli altri errori sono nel nuovo post."), size=116),

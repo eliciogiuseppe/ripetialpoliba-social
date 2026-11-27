@@ -10,7 +10,7 @@ L'obiettivo non sono i follower ma le prenotazioni. Ogni contenuto parla a chi h
   3. Fisica 1, dalla settimana del 12/12.
 
   Le altre materie entrano solo se lo chiede il titolare.
-- **Esoneri:** a fine novembre gli studenti di Informatica e Analisi 1 hanno appena fatto l'esonero e aspettano il voto. I contenuti li aiutano a usare questi giorni e a preparare l'appello. Non scrivere date di esoneri, appelli o voti: non le conosciamo.
+- **Esoneri:** a fine novembre gli studenti di Analisi 1 hanno appena fatto l'esonero e aspettano il voto. Informatica per l'ingegneria **non ha l'esonero** (precisato dal titolare il 27/11): non parlarne mai. I contenuti li aiutano a usare questi giorni e a preparare l'appello. Non scrivere date di esoneri, appelli o voti: non le conosciamo.
 - **Informatica per l'ingegneria:** programma e linguaggio cambiano da docente a docente. Usa solo concetti validi per ogni corso di programmazione (algoritmi, diagrammi di flusso, variabili, condizioni, cicli, array, funzioni, casi limite) e niente sintassi di un linguaggio preciso.
 - **Mix della settimana** (resta 1 post al giorno):
   - 3 caroselli utili su una materia prioritaria: "sotto la lente", errori tipici, formule o scalette in una pagina. Sono il formato più salvato fin qui (C3, C6, C8).
