@@ -2,6 +2,26 @@
 
 Procedura seguita ogni giorno dall'attività programmata delle 12:00 (Europe/Rome).
 
+## Linea editoriale dal 28/11/2026 (decisa da Giuseppe il 27/11)
+L'obiettivo non sono i follower ma le prenotazioni. Ogni contenuto parla a chi ha un esame da preparare in una materia dove i tutor ci sono davvero.
+- **Materie prioritarie, in quest'ordine:**
+  1. Informatica per l'ingegneria;
+  2. Analisi 1;
+  3. Fisica 1, dalla settimana del 12/12.
+
+  Le altre materie entrano solo se lo chiede il titolare.
+- **Esoneri:** a fine novembre gli studenti di Informatica e Analisi 1 hanno appena fatto l'esonero e aspettano il voto. I contenuti li aiutano a usare questi giorni e a preparare l'appello. Non scrivere date di esoneri, appelli o voti: non le conosciamo.
+- **Informatica per l'ingegneria:** programma e linguaggio cambiano da docente a docente. Usa solo concetti validi per ogni corso di programmazione (algoritmi, diagrammi di flusso, variabili, condizioni, cicli, array, funzioni, casi limite) e niente sintassi di un linguaggio preciso.
+- **Mix della settimana** (resta 1 post al giorno):
+  - 3 caroselli utili su una materia prioritaria: "sotto la lente", errori tipici, formule o scalette in una pagina. Sono il formato più salvato fin qui (C3, C6, C8).
+  - 2 post "come funziona per quella materia": lezioni individuali, online o in presenza, pagamento in contanti, lezione spostabile, prenoti dal link in bio. Niente prezzi e niente nomi di tutor.
+  - 1 post sul metodo di studio.
+  - Al massimo 1 Reel, e solo se legato a una materia prioritaria: i Reel generici non hanno avuto salvataggi.
+- **Caption:** una sola azione ("Link in bio") e l'invito a mandare il post a chi deve dare quell'esame.
+- **Stories:** la prima riprende un consiglio del post, la seconda dà un consiglio pratico sulla stessa materia, la terza invita a prenotare.
+- **Tutor:** niente nomi, foto o voti dei tutor finché il titolare non porta il loro consenso scritto.
+- **Contenuti già pronti da riusare:** C12 "Fisica 1 sotto la lente" (`2026-11/c12-*.jpg`, stories `g12-*`) va nella settimana del 12/12. C10 "Il sabato dello studente" non si usa.
+
 ## Regole del titolare (Giuseppe)
 - Il nome del brand è sempre "Ripeti al Poliba".
 - Il ritmo è **1 post o Reel al giorno alle 12:00, più almeno 3 stories**.

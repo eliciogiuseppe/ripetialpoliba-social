@@ -180,19 +180,24 @@
   {
    "data": "2026-11-28",
    "post": {
-    "tipo": "reel",
-    "titolo": "C10 · Reel Il sabato dello studente",
-    "video": "2026-11/c10-reel.mp4",
-    "copertina": "2026-11/c10-cover.jpg",
-    "share_to_feed": true,
-    "caption": "Il sabato dello studente, in 5 orari. 😅\nQuale ti è successo questa settimana? Scrivilo nei commenti.\n\nConsiglio da collega: meglio 3 ore vere che 12 promesse.\n\nE se un esame proprio non torna, su Ripeti al Poliba trovi un tutor che l'ha già passato. Link in bio.\n\n#poliba #politecnicodibari #sessioneesami #vitadauniversitario #studiare"
+    "tipo": "carosello",
+    "titolo": "C13 · Carosello Informatica per l'ingegneria sotto la lente",
+    "immagini": [
+     "2026-11/c13-1.jpg",
+     "2026-11/c13-2.jpg",
+     "2026-11/c13-3.jpg",
+     "2026-11/c13-4.jpg",
+     "2026-11/c13-5.jpg",
+     "2026-11/c13-6.jpg"
+    ],
+    "caption": "Informatica per l'ingegneria sotto la lente 🔍\n\nNel post:\n→ gli argomenti chiave\n→ dove ci si blocca più spesso\n→ 3 regole per prepararla\n→ un esercizio da fare ogni giorno: seguire il codice a mano\n\nProgramma e linguaggio cambiano da corso a corso, ma questi consigli valgono per tutti.\n\nSalvalo e mandalo a chi la deve dare.\n\nSe il codice proprio non torna, su Ripeti al Poliba trovi un tutor che Informatica l'ha già passata. Lezioni individuali, online o in presenza. Link in bio.\n\n#poliba #politecnicodibari #informatica #programmazione #ingegneria #sessioneesami"
    },
    "stories": [
-    "2026-11/g10-story-1.mp4",
-    "2026-11/g10-story-2.mp4",
-    "2026-11/g10-story-3.mp4"
+    "2026-11/g13-story-1.mp4",
+    "2026-11/g13-story-2.mp4",
+    "2026-11/g13-story-3.mp4"
    ],
-   "storia_post": "2026-11/g10-post.mp4"
+   "storia_post": "2026-11/g13-post.mp4"
   },
   {
    "data": "2026-11-29",
@@ -213,23 +218,46 @@
    "data": "2026-11-30",
    "post": {
     "tipo": "carosello",
-    "titolo": "C12 · Carosello Fisica 1 sotto la lente",
+    "titolo": "C14 · Carosello Esonero fatto. E adesso?",
     "immagini": [
-     "2026-11/c12-1.jpg",
-     "2026-11/c12-2.jpg",
-     "2026-11/c12-3.jpg",
-     "2026-11/c12-4.jpg",
-     "2026-11/c12-5.jpg",
-     "2026-11/c12-6.jpg"
+     "2026-11/c14-1.jpg",
+     "2026-11/c14-2.jpg",
+     "2026-11/c14-3.jpg",
+     "2026-11/c14-4.jpg",
+     "2026-11/c14-5.jpg",
+     "2026-11/c14-6.jpg"
     ],
-    "caption": "Fisica 1 sotto la lente 🔍\n\nNel post:\n→ gli argomenti chiave\n→ dove ci si blocca più spesso\n→ 3 regole per prepararla\n→ un esercizio da fare ogni giorno\n\nSalvalo per quando inizi a studiare e mandalo a chi la deve dare.\n\nSe un argomento proprio non torna, su Ripeti al Poliba trovi un tutor che Fisica 1 l'ha già passata. Lezioni individuali, online o in presenza. Link in bio.\n\n#poliba #politecnicodibari #fisica1 #ingegneria #sessioneesami"
+    "caption": "Esonero di Informatica o di Analisi 1 fatto, voto in arrivo? 📝\n\nCome usare questi giorni:\n1. Scrivi subito dove ti sei bloccato\n2. Se è andato bene, non mollare: porta avanti il resto del programma\n3. Se non è andato come volevi, riparti dai punti deboli: l'appello è un'altra occasione\n4. Quando esce il voto, se c'è la visione della prova vai a vederla\n\nMandalo a chi ha fatto l'esonero con te.\n\nVuoi ripartire con qualcuno? Su Ripeti al Poliba prenoti un tutor di Informatica o di Analisi 1 che quell'esame l'ha già passato. Link in bio.\n\n#poliba #politecnicodibari #esonero #analisi1 #informatica #ingegneria"
    },
    "stories": [
-    "2026-11/g12-story-1.mp4",
-    "2026-11/g12-story-2.mp4",
-    "2026-11/g12-story-3.mp4"
+    "2026-11/g14-story-1.mp4",
+    "2026-11/g14-story-2.mp4",
+    "2026-11/g14-story-3.mp4"
    ],
-   "storia_post": "2026-11/g12-post.mp4"
+   "storia_post": "2026-11/g14-post.mp4"
+  },
+  {
+   "data": "2026-12-01",
+   "post": {
+    "tipo": "carosello",
+    "titolo": "C15 · Carosello Informatica: 5 errori che costano punti",
+    "immagini": [
+     "2026-11/c15-1.jpg",
+     "2026-11/c15-2.jpg",
+     "2026-11/c15-3.jpg",
+     "2026-11/c15-4.jpg",
+     "2026-11/c15-5.jpg",
+     "2026-11/c15-6.jpg",
+     "2026-11/c15-7.jpg"
+    ],
+    "caption": "5 errori che costano punti in Informatica per l'ingegneria 💻\n\n1. Scrivere codice prima di avere chiaro l'algoritmo\n2. Il ciclo che sbaglia di uno\n3. Variabili non inizializzate\n4. Confondere = e ==\n5. Non provare i casi limite\n\nValgono in qualsiasi linguaggio studi. In ogni slide trovi cosa fare invece.\n\nSalvalo per il prossimo esercizio e mandalo a chi la deve dare.\n\nSe il codice non torna, su Ripeti al Poliba trovi un tutor di Informatica che l'esame l'ha già passato. Link in bio.\n\n#poliba #politecnicodibari #informatica #programmazione #ingegneria"
+   },
+   "stories": [
+    "2026-11/g15-story-1.mp4",
+    "2026-11/g15-story-2.mp4",
+    "2026-11/g15-story-3.mp4"
+   ],
+   "storia_post": "2026-11/g15-post.mp4"
   }
  ],
  "orari": {
