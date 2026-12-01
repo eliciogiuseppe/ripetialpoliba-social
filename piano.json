@@ -306,6 +306,29 @@
    "storia_post": "2026-11/g17-post.mp4"
   },
   {
+   "data": "2026-12-04",
+   "post": {
+    "tipo": "carosello",
+    "titolo": "C18 · Carosello Informatica: dal testo dell'esercizio all'algoritmo in 4 passi",
+    "immagini": [
+     "2026-12/c18-1.jpg",
+     "2026-12/c18-2.jpg",
+     "2026-12/c18-3.jpg",
+     "2026-12/c18-4.jpg",
+     "2026-12/c18-5.jpg",
+     "2026-12/c18-6.jpg",
+     "2026-12/c18-7.jpg"
+    ],
+    "caption": "Dal testo dell'esercizio all'algoritmo, in 4 passi 💻\n\n1. Cosa entra e cosa esce: trova nella traccia i dati e il risultato\n2. Risolvilo prima a mano, con pochi numeri\n3. Scrivi i passi in pseudocodice o con un diagramma di flusso\n4. Provalo con i casi limite, prima di scrivere il codice\n\nNell'esempio: trovare il più grande tra N numeri. Valgono in qualsiasi linguaggio studi.\n\nSalvalo per il prossimo esercizio e mandalo a chi deve dare Informatica.\n\nSe ti blocchi sulla traccia, su Ripeti al Poliba trovi un tutor di Informatica che l'esame l'ha già passato. Link in bio.\n\n#poliba #politecnicodibari #informatica #programmazione #ingegneria #algoritmi"
+   },
+   "stories": [
+    "2026-12/g18-story-1.mp4",
+    "2026-12/g18-story-2.mp4",
+    "2026-12/g18-story-3.mp4"
+   ],
+   "storia_post": "2026-12/g18-post.mp4"
+  },
+  {
    "data": "2026-12-12",
    "post": {
     "tipo": "carosello",
