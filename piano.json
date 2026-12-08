@@ -445,6 +445,29 @@
    "storia_post": "2026-12/g24-post.mp4"
   },
   {
+   "data": "2026-12-11",
+   "post": {
+    "tipo": "carosello",
+    "titolo": "C25 · Carosello Analisi 1: integrali, per parti o per sostituzione?",
+    "immagini": [
+     "2026-12/c25-1.jpg",
+     "2026-12/c25-2.jpg",
+     "2026-12/c25-3.jpg",
+     "2026-12/c25-4.jpg",
+     "2026-12/c25-5.jpg",
+     "2026-12/c25-6.jpg",
+     "2026-12/c25-7.jpg"
+    ],
+    "caption": "Integrali di Analisi 1: per parti o per sostituzione? ✍️\n\nPrima di scegliere, 3 domande in ordine:\n1. È immediato? Confrontalo con la tabella degli integrali fondamentali\n2. C'è una funzione e, fuori, la sua derivata? Sostituzione\n3. È un prodotto di funzioni diverse, come x·eˣ o x·sin x? Per parti\n\nNel post trovi le due regole, un esempio per ciascuna, chi derivare nel metodo per parti e 2 errori che costano punti.\n\nAlla fine deriva il risultato: se ritrovi la funzione di partenza, è giusto.\n\nSalvalo per il prossimo esercizio e mandalo a chi deve dare Analisi 1.\n\nSe gli integrali proprio non tornano, su Ripeti al Poliba trovi un tutor di Analisi 1 che l'esame l'ha già passato. Lezioni individuali, online o in presenza. Link in bio.\n\n#poliba #politecnicodibari #analisi1 #integrali #matematica #ingegneria"
+   },
+   "stories": [
+    "2026-12/g25-story-1.mp4",
+    "2026-12/g25-story-2.mp4",
+    "2026-12/g25-story-3.mp4"
+   ],
+   "storia_post": "2026-12/g25-post.mp4"
+  },
+  {
    "data": "2026-12-12",
    "post": {
     "tipo": "carosello",
