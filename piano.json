@@ -503,6 +503,29 @@
     "2026-12/g26-story-3.mp4"
    ],
    "storia_post": "2026-12/g26-post.mp4"
+  },
+  {
+   "data": "2026-12-14",
+   "post": {
+    "tipo": "carosello",
+    "titolo": "C27 · Carosello Informatica: array e funzioni, gli errori tipici",
+    "immagini": [
+     "2026-12/c27-1.jpg",
+     "2026-12/c27-2.jpg",
+     "2026-12/c27-3.jpg",
+     "2026-12/c27-4.jpg",
+     "2026-12/c27-5.jpg",
+     "2026-12/c27-6.jpg",
+     "2026-12/c27-7.jpg"
+    ],
+    "caption": "Array e funzioni in Informatica per l'ingegneria: gli errori tipici 💻\n\n4 errori che costano punti:\n1. L'indice fuori dall'array: con N elementi, se l'indice parte da 0 l'ultimo è N − 1\n2. Confondere indice e valore: i è la posizione, a[i] è il valore\n3. La funzione che scrive il risultato invece di restituirlo\n4. Il risultato che si perde: chiami la funzione ma non salvi il valore\n\nNel post trovi un esempio in pseudocodice per ciascuno e il controllo in 5 domande da fare prima di consegnare. Valgono in qualsiasi linguaggio studi.\n\nSalvalo per il prossimo esercizio e mandalo a chi deve dare Informatica per l'ingegneria.\n\nSe il codice proprio non torna, su Ripeti al Poliba trovi un tutor di Informatica che l'esame l'ha già passato. Lezioni individuali, online o in presenza. Link in bio.\n\n#poliba #politecnicodibari #informatica #programmazione #ingegneria #sessioneesami"
+   },
+   "stories": [
+    "2026-12/g27-story-1.mp4",
+    "2026-12/g27-story-2.mp4",
+    "2026-12/g27-story-3.mp4"
+   ],
+   "storia_post": "2026-12/g27-post.mp4"
   }
  ],
  "orari": {
