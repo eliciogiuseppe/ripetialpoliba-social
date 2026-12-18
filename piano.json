@@ -636,6 +636,29 @@
     "2026-12/g32-story-3.mp4"
    ],
    "storia_post": "2026-12/g32-post.mp4"
+  },
+  {
+   "data": "2026-12-21",
+   "post": {
+    "tipo": "carosello",
+    "titolo": "C33 · Carosello Informatica: esegui il codice a mano con la tabella delle variabili",
+    "immagini": [
+     "2026-12/c33-1.jpg",
+     "2026-12/c33-2.jpg",
+     "2026-12/c33-3.jpg",
+     "2026-12/c33-4.jpg",
+     "2026-12/c33-5.jpg",
+     "2026-12/c33-6.jpg",
+     "2026-12/c33-7.jpg"
+    ],
+    "caption": "Il codice non fa quello che dovrebbe? Eseguilo a mano, con la tabella delle variabili 🔍\n\n1. Scegli dati piccoli: 3 elementi bastano\n2. Fai una colonna per ogni variabile, più una per la condizione\n3. Scrivi una riga per ogni giro del ciclo e aggiorna solo quello che cambia\n4. Confronta con il risultato atteso: la prima riga che non torna ti dice dov'è l'errore\n\nNel post trovi l'esempio completo in pseudocodice e un errore scovato riga per riga. Vale in qualsiasi linguaggio studi.\n\nSalvalo per il prossimo esercizio e mandalo a chi deve dare Informatica per l'ingegneria.\n\nSe il codice proprio non torna, su Ripeti al Poliba trovi un tutor di Informatica per l'ingegneria che l'esame l'ha già passato. Lezioni individuali, online o in presenza. Link in bio.\n\n#poliba #politecnicodibari #informatica #programmazione #ingegneria #sessioneesami"
+   },
+   "stories": [
+    "2026-12/g33-story-1.mp4",
+    "2026-12/g33-story-2.mp4",
+    "2026-12/g33-story-3.mp4"
+   ],
+   "storia_post": "2026-12/g33-post.mp4"
   }
  ],
  "orari": {
