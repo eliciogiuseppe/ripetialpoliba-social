@@ -659,6 +659,29 @@
     "2026-12/g33-story-3.mp4"
    ],
    "storia_post": "2026-12/g33-post.mp4"
+  },
+  {
+   "data": "2026-12-22",
+   "post": {
+    "tipo": "carosello",
+    "titolo": "C34 · Carosello Analisi 1: gli sviluppi di Taylor da sapere, in una pagina",
+    "immagini": [
+     "2026-12/c34-1.jpg",
+     "2026-12/c34-2.jpg",
+     "2026-12/c34-3.jpg",
+     "2026-12/c34-4.jpg",
+     "2026-12/c34-5.jpg",
+     "2026-12/c34-6.jpg",
+     "2026-12/c34-7.jpg"
+    ],
+    "caption": "Gli sviluppi di Taylor di Analisi 1, in una pagina 📐\n\nPer x → 0, i quattro da sapere a memoria:\n1. eˣ = 1 + x + x²/2 + x³/6 + o(x³)\n2. ln(1 + x) = x − x²/2 + x³/3 + o(x³)\n3. sin x = x − x³/6 + o(x³)\n4. cos x = 1 − x²/2 + x⁴/24 + o(x⁴)\n\nNel post trovi anche tangente, arcotangente e potenze, un limite risolto passo per passo e 2 errori che costano punti.\n\nSalvalo per il prossimo esercizio e mandalo a chi deve dare Analisi 1.\n\nSe i limiti proprio non tornano, su Ripeti al Poliba trovi un tutor di Analisi 1 che l'esame l'ha già passato. Lezioni individuali, online o in presenza. Link in bio.\n\n#poliba #politecnicodibari #analisi1 #taylor #ingegneria #sessioneesami"
+   },
+   "stories": [
+    "2026-12/g34-story-1.mp4",
+    "2026-12/g34-story-2.mp4",
+    "2026-12/g34-story-3.mp4"
+   ],
+   "storia_post": "2026-12/g34-post.mp4"
   }
  ],
  "orari": {
