@@ -682,6 +682,30 @@
     "2026-12/g34-story-3.mp4"
    ],
    "storia_post": "2026-12/g34-post.mp4"
+  },
+  {
+   "data": "2026-12-23",
+   "post": {
+    "tipo": "carosello",
+    "titolo": "C35 · Carosello Fisica 1: il moto del proiettile in 4 passi",
+    "immagini": [
+     "2026-12/c35-1.jpg",
+     "2026-12/c35-2.jpg",
+     "2026-12/c35-3.jpg",
+     "2026-12/c35-4.jpg",
+     "2026-12/c35-5.jpg",
+     "2026-12/c35-6.jpg",
+     "2026-12/c35-7.jpg",
+     "2026-12/c35-8.jpg"
+    ],
+    "caption": "Il moto del proiettile in Fisica 1, in 4 passi 🎯\n\nSembra un moto solo, ma sono due:\n1. Scegli gli assi: origine nel punto di lancio, y verso l'alto\n2. Scomponi la velocità iniziale: v₀ cos θ in orizzontale, v₀ sin θ in verticale\n3. Tratta i due moti separati: in orizzontale la velocità è costante, in verticale l'accelerazione è −g\n4. Il tempo li collega: trovalo da un'equazione e usalo nell'altra\n\nNel post trovi l'esempio completo, un pallone lanciato a 20 m/s a 30°, e 3 errori che costano punti.\n\nSalvalo per il prossimo esercizio e mandalo a chi deve dare Fisica 1.\n\nSe gli esercizi proprio non tornano, su Ripeti al Poliba trovi un tutor di Fisica 1 che l'esame l'ha già passato. Lezioni individuali, online o in presenza. Link in bio.\n\n#poliba #politecnicodibari #fisica1 #cinematica #ingegneria #sessioneesami"
+   },
+   "stories": [
+    "2026-12/g35-story-1.mp4",
+    "2026-12/g35-story-2.mp4",
+    "2026-12/g35-story-3.mp4"
+   ],
+   "storia_post": "2026-12/g35-post.mp4"
   }
  ],
  "orari": {
