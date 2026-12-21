@@ -1,731 +1,731 @@
 {
-  "nota": "Piano di pubblicazione di @ripetialpoliba. Ogni giorno: alle 12:00 il post, subito dopo la 'storia_post' (story che rilancia il post), poi verso le 13:20 le 3 stories in ordine. URL dei file = base_url + percorso.",
-  "base_url": "https://eliciogiuseppe.github.io/ripetialpoliba-social/",
-  "windsor": {
-    "connettore": "instagram",
-    "account": "17841456358250108"
+ "nota": "Piano di pubblicazione di @ripetialpoliba. Ogni giorno: alle 12:00 il post, subito dopo la 'storia_post' (story che rilancia il post), poi verso le 13:20 le 3 stories in ordine. URL dei file = base_url + percorso.",
+ "base_url": "https://eliciogiuseppe.github.io/ripetialpoliba-social/",
+ "windsor": {
+  "connettore": "instagram",
+  "account": "17841456358250108"
+ },
+ "giorni": [
+  {
+   "data": "2026-11-19",
+   "post": {
+    "tipo": "carosello",
+    "titolo": "C1 · Carosello di lancio",
+    "immagini": [
+     "2026-11/c1-1.jpg",
+     "2026-11/c1-2.jpg",
+     "2026-11/c1-3.jpg",
+     "2026-11/c1-4.jpg",
+     "2026-11/c1-5.jpg",
+     "2026-11/c1-6.jpg"
+    ],
+    "caption": "Chi l'ha già passato te lo spiega. 🎓\n\nRipeti al Poliba nasce per una cosa sola: aiutarti a superare gli esami del Poliba con lezioni tenute da studenti che quegli esami li hanno già superati.\n\n→ Scegli la materia\n→ Scegli giorno e orario\n→ Conferma con la tua email\n\nOnline o in presenza, con pagamento in contanti. Se cambi programma, sposti la lezione dalla tua area personale.\n\nPrenota dal link in bio 👆\n\n#poliba #politecnicodibari #ripetizioni #ingegneria #studentibari"
+   },
+   "stories": [
+    "2026-11/g1-story-1.mp4",
+    "2026-11/g1-story-2.mp4",
+    "2026-11/g1-story-3.mp4"
+   ],
+   "storia_post": "2026-11/g1-post.mp4"
   },
-  "giorni": [
-    {
-      "data": "2026-11-19",
-      "post": {
-        "tipo": "carosello",
-        "titolo": "C1 · Carosello di lancio",
-        "immagini": [
-          "2026-11/c1-1.jpg",
-          "2026-11/c1-2.jpg",
-          "2026-11/c1-3.jpg",
-          "2026-11/c1-4.jpg",
-          "2026-11/c1-5.jpg",
-          "2026-11/c1-6.jpg"
-        ],
-        "caption": "Chi l'ha già passato te lo spiega. 🎓\n\nRipeti al Poliba nasce per una cosa sola: aiutarti a superare gli esami del Poliba con lezioni tenute da studenti che quegli esami li hanno già superati.\n\n→ Scegli la materia\n→ Scegli giorno e orario\n→ Conferma con la tua email\n\nOnline o in presenza, con pagamento in contanti. Se cambi programma, sposti la lezione dalla tua area personale.\n\nPrenota dal link in bio 👆\n\n#poliba #politecnicodibari #ripetizioni #ingegneria #studentibari"
-      },
-      "stories": [
-        "2026-11/g1-story-1.mp4",
-        "2026-11/g1-story-2.mp4",
-        "2026-11/g1-story-3.mp4"
-      ],
-      "storia_post": "2026-11/g1-post.mp4"
-    },
-    {
-      "data": "2026-11-20",
-      "post": {
-        "tipo": "foto",
-        "titolo": "C2 · Diventa tutor",
-        "immagine": "2026-11/c2.jpg",
-        "caption": "Hai preso un bel voto in Analisi, Fisica o Scienza delle costruzioni? Quella fatica può diventare un'entrata.\n\nSu Ripeti al Poliba diventi tutor gratis:\n✔️ proponi le materie che conosci\n✔️ scegli i tuoi orari\n✔️ lezioni online o in presenza, decidi tu dove\n✔️ gli studenti ti trovano e prenotano dalla piattaforma\n\nOgni profilo viene approvato prima di andare online.\n\nCandidati da ripetialpoliba.it → «Registrati come Tutor» (link in bio).\n\nConosci qualcuno che spiega meglio dei libri? Taggalo qui sotto 👇\n\n#poliba #politecnicodibari #tutor #lavoroperstudenti #ingegneria"
-      },
-      "stories": [
-        "2026-11/g2-story-1.mp4",
-        "2026-11/g2-story-2.mp4",
-        "2026-11/g2-story-3.mp4"
-      ],
-      "storia_post": "2026-11/g2-post.mp4"
-    },
-    {
-      "data": "2026-11-21",
-      "post": {
-        "tipo": "reel",
-        "titolo": "C5 · Reel Prenoti in 3 passaggi",
-        "video": "2026-11/c5-reel.mp4",
-        "copertina": "2026-11/c5-cover.jpg",
-        "share_to_feed": true,
-        "caption": "Prenotare una lezione? Bastano 3 passaggi. 👇\n\n1️⃣ Scegli la materia\n2️⃣ Scegli giorno e orario\n3️⃣ Inserisci nome ed email e conferma\n\nLezioni individuali, online o in presenza, con pagamento in contanti. Se cambi programma, sposti la lezione dalla tua area personale.\n\nPrenota su ripetialpoliba.it (link in bio).\n\nMandalo a chi ha un esame in arrivo 📩\n\n#poliba #politecnicodibari #ripetizioni #ingegneria #sessioneesami"
-      },
-      "stories": [
-        "2026-11/g5-story-1.mp4",
-        "2026-11/g5-story-2.mp4",
-        "2026-11/g5-story-3.mp4"
-      ],
-      "storia_post": "2026-11/g5-post.mp4"
-    },
-    {
-      "data": "2026-11-22",
-      "post": {
-        "tipo": "carosello",
-        "titolo": "C3 · Metodo Poli, 5 errori",
-        "immagini": [
-          "2026-11/c3-1.jpg",
-          "2026-11/c3-2.jpg",
-          "2026-11/c3-3.jpg",
-          "2026-11/c3-4.jpg",
-          "2026-11/c3-5.jpg",
-          "2026-11/c3-6.jpg",
-          "2026-11/c3-7.jpg"
-        ],
-        "caption": "Il terzo lo facciamo quasi tutti. Tu in quale ti riconosci? 👀\n\n5 errori che allungano la sessione (e cosa fare invece):\n1. Rileggere invece di ripetere a memoria\n2. Guardare subito la soluzione\n3. Ridursi agli ultimi giorni\n4. Non provare mai una simulazione d'esame\n5. Restare bloccati da soli per giorni\n\nSalva il post e riprendilo quando inizi a preparare il prossimo appello.\n\nE se un esame proprio non torna, su Ripeti al Poliba trovi un tutor che l'ha già passato. Link in bio.\n\n#poliba #politecnicodibari #metododistudio #sessioneesami #universitàbari #studiare"
-      },
-      "stories": [
-        "2026-11/g3-story-1.mp4",
-        "2026-11/g3-story-2.mp4",
-        "2026-11/g3-story-3.mp4"
-      ],
-      "storia_post": "2026-11/g3-post.mp4"
-    },
-    {
-      "data": "2026-11-23",
-      "post": {
-        "tipo": "reel",
-        "titolo": "C4 · Reel I 5 stadi",
-        "video": "2026-11/c4-reel.mp4",
-        "copertina": "2026-11/c4-cover.jpg",
-        "share_to_feed": true,
-        "caption": "Allo stadio 4 ci siamo arrivati tutti. 😅\nTu a che stadio sei? Scrivilo nei commenti.\n\nConsiglio da collega: non aspettare il −2. Prenota prima su ripetialpoliba.it (link in bio).\n\n#poliba #politecnicodibari #sessioneesami #vitadauniversitario #ingegneria"
-      },
-      "stories": [
-        "2026-11/g4-story-1.mp4",
-        "2026-11/g4-story-2.mp4",
-        "2026-11/g4-story-3.mp4"
-      ],
-      "storia_post": "2026-11/g4-post.mp4"
-    },
-    {
-      "data": "2026-11-24",
-      "post": {
-        "tipo": "carosello",
-        "titolo": "C6 · Carosello Analisi 1 sotto la lente",
-        "immagini": [
-          "2026-11/c6-1.jpg",
-          "2026-11/c6-2.jpg",
-          "2026-11/c6-3.jpg",
-          "2026-11/c6-4.jpg",
-          "2026-11/c6-5.jpg",
-          "2026-11/c6-6.jpg"
-        ],
-        "caption": "Analisi 1 sotto la lente 🔍\n\nNel post:\n→ gli argomenti chiave\n→ dove ci si blocca più spesso\n→ 3 regole per prepararla\n→ un esercizio da fare ogni giorno\n\nSalvalo per quando inizi a studiare e mandalo a chi la deve dare.\n\nSe un argomento proprio non torna, su Ripeti al Poliba trovi un tutor che Analisi 1 l'ha già passata. Lezioni individuali, online o in presenza. Link in bio.\n\n#poliba #politecnicodibari #analisi1 #ingegneria #sessioneesami"
-      },
-      "stories": [
-        "2026-11/g6-story-1.mp4",
-        "2026-11/g6-story-2.mp4",
-        "2026-11/g6-story-3.mp4"
-      ],
-      "storia_post": "2026-11/g6-post.mp4"
-    },
-    {
-      "data": "2026-11-25",
-      "post": {
-        "tipo": "reel",
-        "titolo": "C7 · Reel I 5 tipi di studenti in aula studio",
-        "video": "2026-11/c7-reel.mp4",
-        "copertina": "2026-11/c7-cover.jpg",
-        "share_to_feed": true,
-        "caption": "Ogni aula studio ne ha almeno uno. 😄\nTu quale sei? Scrivilo nei commenti 👇\n\nE se ti serve qualcuno che te lo spieghi, su Ripeti al Poliba trovi tutor che quell'esame l'hanno già passato. Link in bio.\n\n#poliba #politecnicodibari #aulastudio #vitadauniversitario #ingegneria"
-      },
-      "stories": [
-        "2026-11/g7-story-1.mp4",
-        "2026-11/g7-story-2.mp4",
-        "2026-11/g7-story-3.mp4"
-      ],
-      "storia_post": "2026-11/g7-post.mp4"
-    },
-    {
-      "data": "2026-11-26",
-      "post": {
-        "tipo": "foto",
-        "titolo": "C8 · Il richiamo attivo in 4 mosse",
-        "immagine": "2026-11/c8.jpg",
-        "caption": "Il metodo di studio da provare stasera: il richiamo attivo. 🧠\n\n1. Studia un argomento\n2. Chiudi libro e appunti\n3. Scrivi o spiega a voce quello che ricordi\n4. Controlla cosa manca e correggi\n\nPoi ripeti dopo qualche giorno. Ti allena a fare quello che chiede l'esame: tirare fuori le cose dalla memoria, non riconoscerle sulla pagina.\n\nSalva il post e provalo con il prossimo argomento.\n\nE se un argomento proprio non torna, su Ripeti al Poliba trovi un tutor che l'ha già passato. Link in bio.\n\n#poliba #politecnicodibari #metododistudio #studiare #ingegneria"
-      },
-      "stories": [
-        "2026-11/g8-story-1.mp4",
-        "2026-11/g8-story-2.mp4",
-        "2026-11/g8-story-3.mp4"
-      ],
-      "storia_post": "2026-11/g8-post.mp4"
-    },
-    {
-      "data": "2026-11-27",
-      "post": {
-        "tipo": "carosello",
-        "titolo": "C9 · Carosello La sessione in 4 settimane",
-        "immagini": [
-          "2026-11/c9-1.jpg",
-          "2026-11/c9-2.jpg",
-          "2026-11/c9-3.jpg",
-          "2026-11/c9-4.jpg",
-          "2026-11/c9-5.jpg",
-          "2026-11/c9-6.jpg",
-          "2026-11/c9-7.jpg"
-        ],
-        "caption": "Come arrivare all'appello senza maratone: la sessione in 4 settimane. 📅\n\nSettimana 1 · mappa e basi\nSettimana 2 · teoria ed esercizi\nSettimana 3 · testi d'esame\nSettimana 4 · simulazioni e ripasso\n\nE ogni domenica controlla dove sei arrivato e sistema la settimana dopo.\n\nSalva il post e mandalo a chi è in sessione con te.\n\nSei indietro? Su Ripeti al Poliba trovi un tutor che quell'esame l'ha già passato. Link in bio.\n\n#poliba #politecnicodibari #metododistudio #sessioneesami #pianodistudio"
-      },
-      "stories": [
-        "2026-11/g9-story-1.mp4",
-        "2026-11/g9-story-2.mp4",
-        "2026-11/g9-story-3.mp4"
-      ],
-      "storia_post": "2026-11/g9-post.mp4"
-    },
-    {
-      "data": "2026-11-28",
-      "post": {
-        "tipo": "carosello",
-        "titolo": "C13 · Carosello Informatica per l'ingegneria sotto la lente",
-        "immagini": [
-          "2026-11/c13-1.jpg",
-          "2026-11/c13-2.jpg",
-          "2026-11/c13-3.jpg",
-          "2026-11/c13-4.jpg",
-          "2026-11/c13-5.jpg",
-          "2026-11/c13-6.jpg"
-        ],
-        "caption": "Informatica per l'ingegneria sotto la lente 🔍\n\nNel post:\n→ gli argomenti chiave\n→ dove ci si blocca più spesso\n→ 3 regole per prepararla\n→ un esercizio da fare ogni giorno: seguire il codice a mano\n\nProgramma e linguaggio cambiano da corso a corso, ma questi consigli valgono per tutti.\n\nSalvalo e mandalo a chi la deve dare.\n\nSe il codice proprio non torna, su Ripeti al Poliba trovi un tutor che Informatica l'ha già passata. Lezioni individuali, online o in presenza. Link in bio.\n\n#poliba #politecnicodibari #informatica #programmazione #ingegneria #sessioneesami"
-      },
-      "stories": [
-        "2026-11/g13-story-1.mp4",
-        "2026-11/g13-story-2.mp4",
-        "2026-11/g13-story-3.mp4"
-      ],
-      "storia_post": "2026-11/g13-post.mp4"
-    },
-    {
-      "data": "2026-11-29",
-      "post": {
-        "tipo": "foto",
-        "titolo": "C11 · Online o in presenza",
-        "immagine": "2026-11/c11.jpg",
-        "caption": "Online o in presenza? Su Ripeti al Poliba puoi fare lezione in tutti e due i modi. 💻📍\n\n→ Online: ti colleghi da dove vuoi\n→ In presenza: il luogo lo sceglie il tutor\n\nIn tutti e due i casi le lezioni sono individuali e il pagamento è in contanti. Con il tutor parli nella chat diretta, anche per mandare file. Se cambi programma, sposti la lezione dalla tua area personale.\n\nPrenota dal link in bio.\n\n#poliba #politecnicodibari #ripetizioni #ingegneria #studentibari"
-      },
-      "stories": [
-        "2026-11/g11-story-1.mp4",
-        "2026-11/g11-story-2.mp4",
-        "2026-11/g11-story-3.mp4"
-      ],
-      "storia_post": "2026-11/g11-post.mp4"
-    },
-    {
-      "data": "2026-11-30",
-      "post": {
-        "tipo": "carosello",
-        "titolo": "C14 · Carosello Esonero di Analisi 1: e adesso?",
-        "immagini": [
-          "2026-11/c14-1.jpg",
-          "2026-11/c14-2.jpg",
-          "2026-11/c14-3.jpg",
-          "2026-11/c14-4.jpg",
-          "2026-11/c14-5.jpg",
-          "2026-11/c14-6.jpg"
-        ],
-        "caption": "Esonero di Analisi 1 fatto, voto in arrivo? 📝\n\nCome usare questi giorni:\n1. Scrivi subito dove ti sei bloccato\n2. Se è andato bene, non mollare: porta avanti il resto del programma\n3. Se non è andato come volevi, riparti dai punti deboli: l'appello è un'altra occasione\n4. Quando esce il voto, se c'è la visione della prova vai a vederla\n\nMandalo a chi ha fatto l'esonero con te.\n\nVuoi ripartire con qualcuno? Su Ripeti al Poliba prenoti un tutor che Analisi 1 l'ha già passata. Lezioni individuali, online o in presenza. Link in bio.\n\n#poliba #politecnicodibari #esonero #analisi1 #ingegneria #sessioneesami"
-      },
-      "stories": [
-        "2026-11/g14-story-1.mp4",
-        "2026-11/g14-story-2.mp4",
-        "2026-11/g14-story-3.mp4"
-      ],
-      "storia_post": "2026-11/g14-post.mp4"
-    },
-    {
-      "data": "2026-12-01",
-      "post": {
-        "tipo": "carosello",
-        "titolo": "C15 · Carosello Informatica: 5 errori che costano punti",
-        "immagini": [
-          "2026-11/c15-1.jpg",
-          "2026-11/c15-2.jpg",
-          "2026-11/c15-3.jpg",
-          "2026-11/c15-4.jpg",
-          "2026-11/c15-5.jpg",
-          "2026-11/c15-6.jpg",
-          "2026-11/c15-7.jpg"
-        ],
-        "caption": "5 errori che costano punti in Informatica per l'ingegneria 💻\n\n1. Scrivere codice prima di avere chiaro l'algoritmo\n2. Il ciclo che sbaglia di uno\n3. Variabili non inizializzate\n4. Confondere = e ==\n5. Non provare i casi limite\n\nValgono in qualsiasi linguaggio studi. In ogni slide trovi cosa fare invece.\n\nSalvalo per il prossimo esercizio e mandalo a chi la deve dare.\n\nSe il codice non torna, su Ripeti al Poliba trovi un tutor di Informatica che l'esame l'ha già passato. Link in bio.\n\n#poliba #politecnicodibari #informatica #programmazione #ingegneria"
-      },
-      "stories": [
-        "2026-11/g15-story-1.mp4",
-        "2026-11/g15-story-2.mp4",
-        "2026-11/g15-story-3.mp4"
-      ],
-      "storia_post": "2026-11/g15-post.mp4"
-    },
-    {
-      "data": "2026-12-02",
-      "post": {
-        "tipo": "carosello",
-        "titolo": "C16 · Carosello Come usare i vecchi testi d'esame",
-        "immagini": [
-          "2026-11/c16-1.jpg",
-          "2026-11/c16-2.jpg",
-          "2026-11/c16-3.jpg",
-          "2026-11/c16-4.jpg",
-          "2026-11/c16-5.jpg",
-          "2026-11/c16-6.jpg",
-          "2026-11/c16-7.jpg"
-        ],
-        "caption": "Come usare i vecchi testi d'esame, senza limitarti a leggerli 📄\n\n1. Sfogliali all'inizio: ti dicono cosa conta\n2. Risolvili senza guardare la soluzione\n3. Fai almeno una prova con il cronometro\n4. Informatica: prima l'algoritmo, poi il codice\n5. Analisi 1: dividi gli esercizi per tipo\n\nSalvalo e mandalo a chi deve dare Informatica o Analisi 1 con te.\n\nUn esercizio proprio non torna? Su Ripeti al Poliba trovi un tutor che quell'esame l'ha già passato. Lezioni individuali, online o in presenza. Link in bio.\n\n#poliba #politecnicodibari #metododistudio #sessioneesami #analisi1 #informatica"
-      },
-      "stories": [
-        "2026-11/g16-story-1.mp4",
-        "2026-11/g16-story-2.mp4",
-        "2026-11/g16-story-3.mp4"
-      ],
-      "storia_post": "2026-11/g16-post.mp4"
-    },
-    {
-      "data": "2026-12-03",
-      "post": {
-        "tipo": "carosello",
-        "titolo": "C17 · Carosello Una lezione di Informatica per l'ingegneria: come funziona",
-        "immagini": [
-          "2026-11/c17-1.jpg",
-          "2026-11/c17-2.jpg",
-          "2026-11/c17-3.jpg",
-          "2026-11/c17-4.jpg",
-          "2026-11/c17-5.jpg",
-          "2026-11/c17-6.jpg",
-          "2026-11/c17-7.jpg"
-        ],
-        "caption": "Come funziona una lezione di Informatica per l'ingegneria su Ripeti al Poliba 💻\n\n1. Prenoti in 3 passaggi: materia, giorno e orario, email\n2. Prima della lezione mandi al tutor l'esercizio in chat, anche come file\n3. Online o in presenza: il luogo lo sceglie il tutor\n4. La lezione è individuale: le domande le fai tu\n5. Paghi in contanti e, se cambi programma, sposti la lezione dalla tua area personale\n\nMandalo a chi deve dare Informatica con te.\n\nPrenota dal link in bio.\n\n#poliba #politecnicodibari #informatica #programmazione #ingegneria #ripetizioni"
-      },
-      "stories": [
-        "2026-11/g17-story-1.mp4",
-        "2026-11/g17-story-2.mp4",
-        "2026-11/g17-story-3.mp4"
-      ],
-      "storia_post": "2026-11/g17-post.mp4"
-    },
-    {
-      "data": "2026-12-04",
-      "post": {
-        "tipo": "carosello",
-        "titolo": "C18 · Carosello Informatica: dal testo dell'esercizio all'algoritmo in 4 passi",
-        "immagini": [
-          "2026-12/c18-1.jpg",
-          "2026-12/c18-2.jpg",
-          "2026-12/c18-3.jpg",
-          "2026-12/c18-4.jpg",
-          "2026-12/c18-5.jpg",
-          "2026-12/c18-6.jpg",
-          "2026-12/c18-7.jpg"
-        ],
-        "caption": "Dal testo dell'esercizio all'algoritmo, in 4 passi 💻\n\n1. Cosa entra e cosa esce: trova nella traccia i dati e il risultato\n2. Risolvilo prima a mano, con pochi numeri\n3. Scrivi i passi in pseudocodice o con un diagramma di flusso\n4. Provalo con i casi limite, prima di scrivere il codice\n\nNell'esempio: trovare il più grande tra N numeri. Valgono in qualsiasi linguaggio studi.\n\nSalvalo per il prossimo esercizio e mandalo a chi deve dare Informatica.\n\nSe ti blocchi sulla traccia, su Ripeti al Poliba trovi un tutor di Informatica che l'esame l'ha già passato. Link in bio.\n\n#poliba #politecnicodibari #informatica #programmazione #ingegneria #algoritmi"
-      },
-      "stories": [
-        "2026-12/g18-story-1.mp4",
-        "2026-12/g18-story-2.mp4",
-        "2026-12/g18-story-3.mp4"
-      ],
-      "storia_post": "2026-12/g18-post.mp4"
-    },
-    {
-      "data": "2026-12-05",
-      "post": {
-        "tipo": "carosello",
-        "titolo": "C19 · Carosello Analisi 1: i limiti notevoli in una pagina",
-        "immagini": [
-          "2026-12/c19-1.jpg",
-          "2026-12/c19-2.jpg",
-          "2026-12/c19-3.jpg",
-          "2026-12/c19-4.jpg",
-          "2026-12/c19-5.jpg",
-          "2026-12/c19-6.jpg",
-          "2026-12/c19-7.jpg"
-        ],
-        "caption": "I limiti notevoli di Analisi 1, in una pagina 📐\n\nNel post:\n→ quelli con seno e coseno\n→ quelli con esponenziali e logaritmi\n→ il numero e e le forme del tipo 1^∞\n→ il trucco per usarli con 3x, x² e simili\n→ 2 errori che costano punti\n\nSalvalo per il prossimo esercizio e mandalo a chi deve dare Analisi 1.\n\nSe i limiti proprio non tornano, su Ripeti al Poliba trovi un tutor di Analisi 1 che l'esame l'ha già passato. Lezioni individuali, online o in presenza. Link in bio.\n\n#poliba #politecnicodibari #analisi1 #limiti #matematica #ingegneria"
-      },
-      "stories": [
-        "2026-12/g19-story-1.mp4",
-        "2026-12/g19-story-2.mp4",
-        "2026-12/g19-story-3.mp4"
-      ],
-      "storia_post": "2026-12/g19-post.mp4"
-    },
-    {
-      "data": "2026-12-06",
-      "post": {
-        "tipo": "foto",
-        "titolo": "C20 · Post Metodo Poli: rifare un esercizio sbagliato in 4 mosse",
-        "immagine": "2026-12/c20.jpg",
-        "caption": "Buon San Nicola! 🎁 Se oggi ti avanza mezz'ora, usala così: riprendi un esercizio che ti è venuto sbagliato e rifallo in 4 mosse ✍️\n\n1. Trova il punto: il passaggio esatto in cui si è rotto il ragionamento\n2. Capisci perché: un conto, una regola che non ricordavi o il metodo\n3. Rifallo da zero, senza guardare la soluzione\n4. Riprova dopo qualche giorno, anche su un esercizio simile\n\nE tieni un quaderno degli errori: prima dell'appello è il ripasso più utile che hai.\n\nVale per Analisi 1, anche per gli esercizi dell'esonero, e per Informatica: un limite che non torna o un ciclo che sbaglia di uno.\n\nSalvalo e mandalo a chi deve dare Analisi 1 o Informatica con te.\n\nSe lo stesso errore torna sempre, su Ripeti al Poliba trovi un tutor che l'esame l'ha già passato. Lezioni individuali, online o in presenza. Link in bio.\n\n#poliba #politecnicodibari #metododistudio #analisi1 #informatica #ingegneria"
-      },
-      "stories": [
-        "2026-12/g20-story-1.mp4",
-        "2026-12/g20-story-2.mp4",
-        "2026-12/g20-story-3.mp4"
-      ],
-      "storia_post": "2026-12/g20-post.mp4"
-    },
-    {
-      "data": "2026-12-07",
-      "post": {
-        "tipo": "carosello",
-        "titolo": "C21 · Carosello Analisi 1: lo studio di funzione, la scaletta completa",
-        "immagini": [
-          "2026-12/c21-1.jpg",
-          "2026-12/c21-2.jpg",
-          "2026-12/c21-3.jpg",
-          "2026-12/c21-4.jpg",
-          "2026-12/c21-5.jpg",
-          "2026-12/c21-6.jpg",
-          "2026-12/c21-7.jpg"
-        ],
-        "caption": "Lo studio di funzione di Analisi 1, con la scaletta completa 📈\n\n1. Dominio\n2. Simmetrie: pari o dispari\n3. Intersezioni con gli assi e segno\n4. Limiti agli estremi e asintoti\n5. Derivata prima: dove cresce, massimi e minimi\n6. Derivata seconda: concavità e flessi\n7. Il grafico, che deve tornare con tutto il resto\n\nNel post trovi anche le formule degli asintoti e 2 errori che costano punti.\n\nSalvalo per il prossimo esercizio e mandalo a chi deve dare Analisi 1.\n\nSe lo studio di funzione proprio non torna, su Ripeti al Poliba trovi un tutor di Analisi 1 che l'esame l'ha già passato. Lezioni individuali, online o in presenza. Link in bio.\n\n#poliba #politecnicodibari #analisi1 #studiodifunzione #matematica #ingegneria"
-      },
-      "stories": [
-        "2026-12/g21-story-1.mp4",
-        "2026-12/g21-story-2.mp4",
-        "2026-12/g21-story-3.mp4"
-      ],
-      "storia_post": "2026-12/g21-post.mp4"
-    },
-    {
-      "data": "2026-12-08",
-      "post": {
-        "tipo": "foto",
-        "titolo": "C22 · Post Ponte dell'Immacolata: mezza giornata di Analisi 1",
-        "immagine": "2026-12/c22.jpg",
-        "caption": "Ponte dell'Immacolata: mattina di Analisi 1, pomeriggio libero ☀️\n\nMezza giornata basta, se la usi bene:\n1. A memoria: scrivi limiti notevoli e derivate fondamentali senza guardare, poi controlla\n2. Un esercizio intero: prendi uno studio di funzione da un vecchio testo d'esame e fallo senza soluzione\n3. Una pausa vera, lontano dal telefono\n4. Segna i dubbi: i passaggi dove ti sei bloccato sono quelli da chiarire in settimana\n\nPoi chiudi il quaderno e goditi il ponte.\n\nSalvalo e mandalo a chi deve dare Analisi 1.\n\nSe i dubbi sono tanti, su Ripeti al Poliba trovi un tutor di Analisi 1 che l'esame l'ha già passato. Lezioni individuali, online o in presenza. Link in bio.\n\n#poliba #politecnicodibari #analisi1 #metodostudio #ingegneria #immacolata"
-      },
-      "stories": [
-        "2026-12/g22-story-1.mp4",
-        "2026-12/g22-story-2.mp4",
-        "2026-12/g22-story-3.mp4"
-      ],
-      "storia_post": "2026-12/g22-post.mp4"
-    },
-    {
-      "data": "2026-12-09",
-      "post": {
-        "tipo": "reel",
-        "titolo": "C23 · Reel Analisi 1: le derivate fondamentali in 20 secondi",
-        "video": "2026-12/c23-reel.mp4",
-        "copertina": "2026-12/c23-cover.jpg",
-        "share_to_feed": true,
-        "caption": "Le derivate fondamentali di Analisi 1, in 20 secondi ⏱️\n\nFermalo dove ti serve:\n→ potenze e radici\n→ esponenziali e logaritmi\n→ seno, coseno e tangente\n→ le funzioni inverse\n→ prodotto, quoziente e regola della catena\n\nSalvalo per il prossimo esercizio e mandalo a chi deve dare Analisi 1.\n\nSe le derivate proprio non tornano, su Ripeti al Poliba trovi un tutor di Analisi 1 che l'esame l'ha già passato. Lezioni individuali, online o in presenza. Link in bio.\n\n#poliba #politecnicodibari #analisi1 #derivate #matematica #ingegneria"
-      },
-      "stories": [
-        "2026-12/g23-story-1.mp4",
-        "2026-12/g23-story-2.mp4",
-        "2026-12/g23-story-3.mp4"
-      ],
-      "storia_post": "2026-12/g23-post.mp4"
-    },
-    {
-      "data": "2026-12-10",
-      "post": {
-        "tipo": "carosello",
-        "titolo": "C24 · Carosello Una lezione di Analisi 1: come funziona",
-        "immagini": [
-          "2026-12/c24-1.jpg",
-          "2026-12/c24-2.jpg",
-          "2026-12/c24-3.jpg",
-          "2026-12/c24-4.jpg",
-          "2026-12/c24-5.jpg",
-          "2026-12/c24-6.jpg",
-          "2026-12/c24-7.jpg"
-        ],
-        "caption": "Come funziona una lezione di Analisi 1 su Ripeti al Poliba 📐\n\n1. Prenoti in 3 passaggi: materia, giorno e orario, email\n2. Prima della lezione mandi al tutor l'esercizio e i tuoi passaggi in chat, anche come file\n3. Online o in presenza: il luogo lo sceglie il tutor\n4. La lezione è individuale: le domande le fai tu\n5. Paghi in contanti e, se cambi programma, sposti la lezione dalla tua area personale\n\nMandalo a chi deve dare Analisi 1 con te.\n\nPrenota dal link in bio.\n\n#poliba #politecnicodibari #analisi1 #matematica #ingegneria #ripetizioni"
-      },
-      "stories": [
-        "2026-12/g24-story-1.mp4",
-        "2026-12/g24-story-2.mp4",
-        "2026-12/g24-story-3.mp4"
-      ],
-      "storia_post": "2026-12/g24-post.mp4"
-    },
-    {
-      "data": "2026-12-11",
-      "post": {
-        "tipo": "carosello",
-        "titolo": "C25 · Carosello Analisi 1: integrali, per parti o per sostituzione?",
-        "immagini": [
-          "2026-12/c25-1.jpg",
-          "2026-12/c25-2.jpg",
-          "2026-12/c25-3.jpg",
-          "2026-12/c25-4.jpg",
-          "2026-12/c25-5.jpg",
-          "2026-12/c25-6.jpg",
-          "2026-12/c25-7.jpg"
-        ],
-        "caption": "Integrali di Analisi 1: per parti o per sostituzione? ✍️\n\nPrima di scegliere, 3 domande in ordine:\n1. È immediato? Confrontalo con la tabella degli integrali fondamentali\n2. C'è una funzione e, fuori, la sua derivata? Sostituzione\n3. È un prodotto di funzioni diverse, come x·eˣ o x·sin x? Per parti\n\nNel post trovi le due regole, un esempio per ciascuna, chi derivare nel metodo per parti e 2 errori che costano punti.\n\nAlla fine deriva il risultato: se ritrovi la funzione di partenza, è giusto.\n\nSalvalo per il prossimo esercizio e mandalo a chi deve dare Analisi 1.\n\nSe gli integrali proprio non tornano, su Ripeti al Poliba trovi un tutor di Analisi 1 che l'esame l'ha già passato. Lezioni individuali, online o in presenza. Link in bio.\n\n#poliba #politecnicodibari #analisi1 #integrali #matematica #ingegneria"
-      },
-      "stories": [
-        "2026-12/g25-story-1.mp4",
-        "2026-12/g25-story-2.mp4",
-        "2026-12/g25-story-3.mp4"
-      ],
-      "storia_post": "2026-12/g25-post.mp4"
-    },
-    {
-      "data": "2026-12-12",
-      "post": {
-        "tipo": "carosello",
-        "titolo": "C12 · Carosello Fisica 1 sotto la lente",
-        "immagini": [
-          "2026-11/c12-1.jpg",
-          "2026-11/c12-2.jpg",
-          "2026-11/c12-3.jpg",
-          "2026-11/c12-4.jpg",
-          "2026-11/c12-5.jpg",
-          "2026-11/c12-6.jpg"
-        ],
-        "caption": "Fisica 1 sotto la lente 🔍\n\nNel post:\n→ gli argomenti chiave\n→ dove ci si blocca più spesso\n→ 3 regole per prepararla\n→ un esercizio da fare ogni giorno\n\nSalvalo per quando inizi a studiare e mandalo a chi la deve dare.\n\nSe un argomento proprio non torna, su Ripeti al Poliba trovi un tutor che Fisica 1 l'ha già passata. Lezioni individuali, online o in presenza. Link in bio.\n\n#poliba #politecnicodibari #fisica1 #ingegneria #sessioneesami"
-      },
-      "stories": [
-        "2026-11/g12-story-1.mp4",
-        "2026-11/g12-story-2.mp4",
-        "2026-11/g12-story-3.mp4"
-      ],
-      "storia_post": "2026-11/g12-post.mp4"
-    },
-    {
-      "data": "2026-12-13",
-      "post": {
-        "tipo": "foto",
-        "titolo": "C26 · Post Metodo Poli: feste con l'appello dopo, un piano leggero",
-        "immagine": "2026-12/c26.jpg",
-        "caption": "Le feste arrivano e l'appello viene dopo? Ecco un piano leggero per arrivarci pronto, senza rinunciare alle vacanze 🎄\n\n1. Scegli i giorni: prima che inizino le feste, segna sul calendario quelli di studio e quelli liberi\n2. La mattina si studia: un blocco fisso, sempre alla stessa ora. Il pomeriggio è tuo\n3. Un obiettivo al giorno: un argomento o un tipo di esercizio, scelto la sera prima\n4. Una prova d'esame a fine feste: un vecchio testo, con il tempo, per capire a che punto sei\n\nNei giorni di festa stacca davvero: il piano funziona anche perché è leggero.\n\nVale per Informatica per l'ingegneria, Analisi 1 e Fisica 1.\n\nSalvalo e mandalo a chi ha un appello dopo le feste.\n\nSe un argomento proprio non torna, su Ripeti al Poliba trovi un tutor che l'esame l'ha già passato. Lezioni individuali, online o in presenza. Link in bio.\n\n#poliba #politecnicodibari #metododistudio #sessioneesami #ingegneria #natale"
-      },
-      "stories": [
-        "2026-12/g26-story-1.mp4",
-        "2026-12/g26-story-2.mp4",
-        "2026-12/g26-story-3.mp4"
-      ],
-      "storia_post": "2026-12/g26-post.mp4"
-    },
-    {
-      "data": "2026-12-14",
-      "post": {
-        "tipo": "carosello",
-        "titolo": "C27 · Carosello Informatica: array e funzioni, gli errori tipici",
-        "immagini": [
-          "2026-12/c27-1.jpg",
-          "2026-12/c27-2.jpg",
-          "2026-12/c27-3.jpg",
-          "2026-12/c27-4.jpg",
-          "2026-12/c27-5.jpg",
-          "2026-12/c27-6.jpg",
-          "2026-12/c27-7.jpg"
-        ],
-        "caption": "Array e funzioni in Informatica per l'ingegneria: gli errori tipici 💻\n\n4 errori che costano punti:\n1. L'indice fuori dall'array: con N elementi, se l'indice parte da 0 l'ultimo è N − 1\n2. Confondere indice e valore: i è la posizione, a[i] è il valore\n3. La funzione che scrive il risultato invece di restituirlo\n4. Il risultato che si perde: chiami la funzione ma non salvi il valore\n\nNel post trovi un esempio in pseudocodice per ciascuno e il controllo in 5 domande da fare prima di consegnare. Valgono in qualsiasi linguaggio studi.\n\nSalvalo per il prossimo esercizio e mandalo a chi deve dare Informatica per l'ingegneria.\n\nSe il codice proprio non torna, su Ripeti al Poliba trovi un tutor di Informatica che l'esame l'ha già passato. Lezioni individuali, online o in presenza. Link in bio.\n\n#poliba #politecnicodibari #informatica #programmazione #ingegneria #sessioneesami"
-      },
-      "stories": [
-        "2026-12/g27-story-1.mp4",
-        "2026-12/g27-story-2.mp4",
-        "2026-12/g27-story-3.mp4"
-      ],
-      "storia_post": "2026-12/g27-post.mp4"
-    },
-    {
-      "data": "2026-12-16",
-      "post": {
-        "tipo": "foto",
-        "titolo": "C29 · Post Prenota prima delle feste (Informatica, Analisi 1, Fisica 1)",
-        "immagine": "2026-12/c29.jpg",
-        "caption": "Un argomento che non torna e l'appello dopo le feste? Chiariscilo adesso, prima che inizino 🎄\n\nSu Ripeti al Poliba funziona così:\n1. Prenoti in 3 passaggi: materia, giorno e orario, email\n2. Prima della lezione mandi al tutor l'esercizio e i tuoi dubbi in chat, anche come file\n3. Online o in presenza: il luogo lo sceglie il tutor\n4. La lezione è individuale: le domande le fai tu\n5. Paghi in contanti e, se cambi programma, sposti la lezione dalla tua area personale\n\nVale per Informatica per l'ingegneria, Analisi 1 e Fisica 1, con un tutor che l'esame l'ha già passato.\n\nMandalo a chi ha un appello dopo le feste.\n\nPrenota dal link in bio.\n\n#poliba #politecnicodibari #ingegneria #sessioneesami #analisi1 #fisica1 #informatica"
-      },
-      "stories": [
-        "2026-12/g29-story-1.mp4",
-        "2026-12/g29-story-2.mp4",
-        "2026-12/g29-story-3.mp4"
-      ],
-      "storia_post": "2026-12/g29-post.mp4"
-    },
-    {
-      "data": "2026-12-17",
-      "post": {
-        "tipo": "carosello",
-        "titolo": "C30 · Carosello Analisi 1: 5 errori che costano punti allo scritto",
-        "immagini": [
-          "2026-12/c30-1.jpg",
-          "2026-12/c30-2.jpg",
-          "2026-12/c30-3.jpg",
-          "2026-12/c30-4.jpg",
-          "2026-12/c30-5.jpg",
-          "2026-12/c30-6.jpg",
-          "2026-12/c30-7.jpg",
-          "2026-12/c30-8.jpg"
-        ],
-        "caption": "Analisi 1: 5 errori che costano punti allo scritto ✍️\n\n1. Moltiplicare per il denominatore in una disequazione fratta: il segno va studiato\n2. Scrivere √(x²) = x: in realtà è |x|\n3. Le proprietà inventate, come ln(a + b) = ln a + ln b\n4. De l'Hôpital senza controllare che la forma sia 0/0 o ∞/∞\n5. sin x ~ x dentro una differenza: lì serve Taylor\n\nNel post trovi un esempio per ciascuno, la versione giusta e il controllo in 5 domande da fare prima di consegnare.\n\nSalvalo per il prossimo esercizio e mandalo a chi deve dare Analisi 1.\n\nSe gli esercizi proprio non tornano, su Ripeti al Poliba trovi un tutor di Analisi 1 che l'esame l'ha già passato. Lezioni individuali, online o in presenza. Link in bio.\n\n#poliba #politecnicodibari #analisi1 #matematica #ingegneria #sessioneesami"
-      },
-      "stories": [
-        "2026-12/g30-story-1.mp4",
-        "2026-12/g30-story-2.mp4",
-        "2026-12/g30-story-3.mp4"
-      ],
-      "storia_post": "2026-12/g30-post.mp4"
-    },
-    {
-      "data": "2026-12-18",
-      "post": {
-        "tipo": "carosello",
-        "titolo": "C28 · Carosello Fisica 1: il diagramma delle forze in 4 passi",
-        "immagini": [
-          "2026-12/c28-1.jpg",
-          "2026-12/c28-2.jpg",
-          "2026-12/c28-3.jpg",
-          "2026-12/c28-4.jpg",
-          "2026-12/c28-5.jpg",
-          "2026-12/c28-6.jpg",
-          "2026-12/c28-7.jpg"
-        ],
-        "caption": "Il diagramma delle forze di Fisica 1, in 4 passi ✏️\n\nÈ il primo passo di quasi ogni esercizio di dinamica:\n1. Isola il corpo: disegnalo da solo, staccato dal resto\n2. Prima il peso: m·g, verticale verso il basso\n3. Poi i contatti: una forza per ogni cosa che tocca il corpo (normale, attrito, tensione)\n4. Scegli gli assi e scomponi, poi scrivi la seconda legge di Newton asse per asse\n\nNel post trovi l'esempio del blocco sul piano inclinato, le equazioni lungo x e lungo y e 3 errori che costano punti.\n\nSalvalo per il prossimo esercizio e mandalo a chi deve dare Fisica 1.\n\nSe le forze proprio non tornano, su Ripeti al Poliba trovi un tutor di Fisica 1 che l'esame l'ha già passato. Lezioni individuali, online o in presenza. Link in bio.\n\n#poliba #politecnicodibari #fisica1 #dinamica #ingegneria #sessioneesami"
-      },
-      "stories": [
-        "2026-12/g28-story-1.mp4",
-        "2026-12/g28-story-2.mp4",
-        "2026-12/g28-story-3.mp4"
-      ],
-      "storia_post": "2026-12/g28-post.mp4",
-      "nota": "Previsto il 15/12 e non pubblicato quel giorno: recuperato il 18/12."
-    },
-    {
-      "data": "2026-12-19",
-      "post": {
-        "tipo": "carosello",
-        "titolo": "C31 · Carosello Fisica 1: forze o energia? Quando conviene la conservazione",
-        "immagini": [
-          "2026-12/c31-1.jpg",
-          "2026-12/c31-2.jpg",
-          "2026-12/c31-3.jpg",
-          "2026-12/c31-4.jpg",
-          "2026-12/c31-5.jpg",
-          "2026-12/c31-6.jpg",
-          "2026-12/c31-7.jpg",
-          "2026-12/c31-8.jpg"
-        ],
-        "caption": "Forze o energia? In Fisica 1 la scelta giusta accorcia l'esercizio ⚡\n\nPrima di partire, chiediti cosa vuole il testo:\n1. Una velocità o un'altezza? Prova con l'energia\n2. Un percorso curvo, come uno scivolo o un pendolo? Energia: senza attrito contano solo le quote\n3. Il tempo o l'accelerazione? Forze e leggi del moto\n4. Una forza, come la tensione o la normale? Newton\n\nNel post trovi il lavoro, l'energia cinetica, la conservazione, l'esempio dello scivolo e 3 errori che costano punti.\n\nSalvalo per il prossimo esercizio e mandalo a chi deve dare Fisica 1.\n\nSe gli esercizi proprio non tornano, su Ripeti al Poliba trovi un tutor di Fisica 1 che l'esame l'ha già passato. Lezioni individuali, online o in presenza. Link in bio.\n\n#poliba #politecnicodibari #fisica1 #energia #ingegneria #sessioneesami"
-      },
-      "stories": [
-        "2026-12/g31-story-1.mp4",
-        "2026-12/g31-story-2.mp4",
-        "2026-12/g31-story-3.mp4"
-      ],
-      "storia_post": "2026-12/g31-post.mp4"
-    },
-    {
-      "data": "2026-12-20",
-      "post": {
-        "tipo": "carosello",
-        "titolo": "C32 · Carosello Una lezione di Fisica 1: come funziona",
-        "immagini": [
-          "2026-12/c32-1.jpg",
-          "2026-12/c32-2.jpg",
-          "2026-12/c32-3.jpg",
-          "2026-12/c32-4.jpg",
-          "2026-12/c32-5.jpg",
-          "2026-12/c32-6.jpg",
-          "2026-12/c32-7.jpg"
-        ],
-        "caption": "Come funziona una lezione di Fisica 1 su Ripeti al Poliba ⚙️\n\n1. Prenoti in 3 passaggi: materia, giorno e orario, email\n2. Prima della lezione mandi al tutor l'esercizio, i tuoi passaggi e il diagramma delle forze in chat, anche come file\n3. Online o in presenza: il luogo lo sceglie il tutor\n4. La lezione è individuale: le domande le fai tu\n5. Paghi in contanti e, se cambi programma, sposti la lezione dalla tua area personale\n\nMandalo a chi deve dare Fisica 1 con te.\n\nPrenota dal link in bio.\n\n#poliba #politecnicodibari #fisica1 #fisica #ingegneria #ripetizioni"
-      },
-      "stories": [
-        "2026-12/g32-story-1.mp4",
-        "2026-12/g32-story-2.mp4",
-        "2026-12/g32-story-3.mp4"
-      ],
-      "storia_post": "2026-12/g32-post.mp4"
-    },
-    {
-      "data": "2026-12-21",
-      "post": {
-        "tipo": "carosello",
-        "titolo": "C33 · Carosello Informatica: esegui il codice a mano con la tabella delle variabili",
-        "immagini": [
-          "2026-12/c33-1.jpg",
-          "2026-12/c33-2.jpg",
-          "2026-12/c33-3.jpg",
-          "2026-12/c33-4.jpg",
-          "2026-12/c33-5.jpg",
-          "2026-12/c33-6.jpg",
-          "2026-12/c33-7.jpg"
-        ],
-        "caption": "Il codice non fa quello che dovrebbe? Eseguilo a mano, con la tabella delle variabili 🔍\n\n1. Scegli dati piccoli: 3 elementi bastano\n2. Fai una colonna per ogni variabile, più una per la condizione\n3. Scrivi una riga per ogni giro del ciclo e aggiorna solo quello che cambia\n4. Confronta con il risultato atteso: la prima riga che non torna ti dice dov'è l'errore\n\nNel post trovi l'esempio completo in pseudocodice e un errore scovato riga per riga. Vale in qualsiasi linguaggio studi.\n\nSalvalo per il prossimo esercizio e mandalo a chi deve dare Informatica per l'ingegneria.\n\nSe il codice proprio non torna, su Ripeti al Poliba trovi un tutor di Informatica per l'ingegneria che l'esame l'ha già passato. Lezioni individuali, online o in presenza. Link in bio.\n\n#poliba #politecnicodibari #informatica #programmazione #ingegneria #sessioneesami"
-      },
-      "stories": [
-        "2026-12/g33-story-1.mp4",
-        "2026-12/g33-story-2.mp4",
-        "2026-12/g33-story-3.mp4"
-      ],
-      "storia_post": "2026-12/g33-post.mp4"
-    },
-    {
-      "data": "2026-12-22",
-      "post": {
-        "tipo": "carosello",
-        "titolo": "C34 · Carosello Analisi 1: gli sviluppi di Taylor da sapere, in una pagina",
-        "immagini": [
-          "2026-12/c34-1.jpg",
-          "2026-12/c34-2.jpg",
-          "2026-12/c34-3.jpg",
-          "2026-12/c34-4.jpg",
-          "2026-12/c34-5.jpg",
-          "2026-12/c34-6.jpg",
-          "2026-12/c34-7.jpg"
-        ],
-        "caption": "Gli sviluppi di Taylor di Analisi 1, in una pagina 📐\n\nPer x → 0, i quattro da sapere a memoria:\n1. eˣ = 1 + x + x²/2 + x³/6 + o(x³)\n2. ln(1 + x) = x − x²/2 + x³/3 + o(x³)\n3. sin x = x − x³/6 + o(x³)\n4. cos x = 1 − x²/2 + x⁴/24 + o(x⁴)\n\nNel post trovi anche tangente, arcotangente e potenze, un limite risolto passo per passo e 2 errori che costano punti.\n\nSalvalo per il prossimo esercizio e mandalo a chi deve dare Analisi 1.\n\nSe i limiti proprio non tornano, su Ripeti al Poliba trovi un tutor di Analisi 1 che l'esame l'ha già passato. Lezioni individuali, online o in presenza. Link in bio.\n\n#poliba #politecnicodibari #analisi1 #taylor #ingegneria #sessioneesami"
-      },
-      "stories": [
-        "2026-12/g34-story-1.mp4",
-        "2026-12/g34-story-2.mp4",
-        "2026-12/g34-story-3.mp4"
-      ],
-      "storia_post": "2026-12/g34-post.mp4"
-    },
-    {
-      "data": "2026-12-23",
-      "post": {
-        "tipo": "carosello",
-        "titolo": "C35 · Carosello Fisica 1: il moto del proiettile in 4 passi",
-        "immagini": [
-          "2026-12/c35-1.jpg",
-          "2026-12/c35-2.jpg",
-          "2026-12/c35-3.jpg",
-          "2026-12/c35-4.jpg",
-          "2026-12/c35-5.jpg",
-          "2026-12/c35-6.jpg",
-          "2026-12/c35-7.jpg",
-          "2026-12/c35-8.jpg"
-        ],
-        "caption": "Il moto del proiettile in Fisica 1, in 4 passi 🎯\n\nSembra un moto solo, ma sono due:\n1. Scegli gli assi: origine nel punto di lancio, y verso l'alto\n2. Scomponi la velocità iniziale: v₀ cos θ in orizzontale, v₀ sin θ in verticale\n3. Tratta i due moti separati: in orizzontale la velocità è costante, in verticale l'accelerazione è −g\n4. Il tempo li collega: trovalo da un'equazione e usalo nell'altra\n\nNel post trovi l'esempio completo, un pallone lanciato a 20 m/s a 30°, e 3 errori che costano punti.\n\nSalvalo per il prossimo esercizio e mandalo a chi deve dare Fisica 1.\n\nSe gli esercizi proprio non tornano, su Ripeti al Poliba trovi un tutor di Fisica 1 che l'esame l'ha già passato. Lezioni individuali, online o in presenza. Link in bio.\n\n#poliba #politecnicodibari #fisica1 #cinematica #ingegneria #sessioneesami"
-      },
-      "stories": [
-        "2026-12/g35-story-1.mp4",
-        "2026-12/g35-story-2.mp4",
-        "2026-12/g35-story-3.mp4"
-      ],
-      "storia_post": "2026-12/g35-post.mp4"
-    },
-    {
-      "data": "2026-12-24",
-      "post": {
-        "tipo": "foto",
-        "titolo": "C36 · Post Metodo Poli: 4 righe prima di chiudere i libri (Vigilia di Natale)",
-        "immagine": "2026-12/c36.jpg",
-        "caption": "Stai per chiudere i libri per le feste? Prima scrivi 4 righe su un foglio, poi stacca davvero 🎄\n\n1. Fin dove sei arrivato: l'ultimo argomento che sai rifare da solo\n2. Cosa non torna: il passaggio preciso, non il capitolo intero\n3. Il prossimo esercizio: uno solo, già scelto\n4. Quando riparti: giorno e ora\n\nQuando riapri il quaderno non devi decidere niente: leggi il foglio e inizi.\n\nL'esempio nel post è di Analisi 1, ma funziona anche per Fisica 1 e Informatica per l'ingegneria.\n\nSalvalo e mandalo a chi ha un appello dopo le feste.\n\nSe è la riga 2 a riempirsi, su Ripeti al Poliba trovi un tutor che l'esame l'ha già passato. Lezioni individuali, online o in presenza. Link in bio.\n\nBuona Vigilia!\n\n#poliba #politecnicodibari #metododistudio #analisi1 #ingegneria #sessioneesami"
-      },
-      "stories": [
-        "2026-12/g36-story-1.mp4",
-        "2026-12/g36-story-2.mp4",
-        "2026-12/g36-story-3.mp4"
-      ],
-      "storia_post": "2026-12/g36-post.mp4"
-    }
-  ],
-  "orari": {
-    "post": "12:00",
-    "storia_post": "subito dopo il post",
-    "stories": "circa 13:20 (1 ora e 20 dopo il post)"
+  {
+   "data": "2026-11-20",
+   "post": {
+    "tipo": "foto",
+    "titolo": "C2 · Diventa tutor",
+    "immagine": "2026-11/c2.jpg",
+    "caption": "Hai preso un bel voto in Analisi, Fisica o Scienza delle costruzioni? Quella fatica può diventare un'entrata.\n\nSu Ripeti al Poliba diventi tutor gratis:\n✔️ proponi le materie che conosci\n✔️ scegli i tuoi orari\n✔️ lezioni online o in presenza, decidi tu dove\n✔️ gli studenti ti trovano e prenotano dalla piattaforma\n\nOgni profilo viene approvato prima di andare online.\n\nCandidati da ripetialpoliba.it → «Registrati come Tutor» (link in bio).\n\nConosci qualcuno che spiega meglio dei libri? Taggalo qui sotto 👇\n\n#poliba #politecnicodibari #tutor #lavoroperstudenti #ingegneria"
+   },
+   "stories": [
+    "2026-11/g2-story-1.mp4",
+    "2026-11/g2-story-2.mp4",
+    "2026-11/g2-story-3.mp4"
+   ],
+   "storia_post": "2026-11/g2-post.mp4"
+  },
+  {
+   "data": "2026-11-21",
+   "post": {
+    "tipo": "reel",
+    "titolo": "C5 · Reel Prenoti in 3 passaggi",
+    "video": "2026-11/c5-reel.mp4",
+    "copertina": "2026-11/c5-cover.jpg",
+    "share_to_feed": true,
+    "caption": "Prenotare una lezione? Bastano 3 passaggi. 👇\n\n1️⃣ Scegli la materia\n2️⃣ Scegli giorno e orario\n3️⃣ Inserisci nome ed email e conferma\n\nLezioni individuali, online o in presenza, con pagamento in contanti. Se cambi programma, sposti la lezione dalla tua area personale.\n\nPrenota su ripetialpoliba.it (link in bio).\n\nMandalo a chi ha un esame in arrivo 📩\n\n#poliba #politecnicodibari #ripetizioni #ingegneria #sessioneesami"
+   },
+   "stories": [
+    "2026-11/g5-story-1.mp4",
+    "2026-11/g5-story-2.mp4",
+    "2026-11/g5-story-3.mp4"
+   ],
+   "storia_post": "2026-11/g5-post.mp4"
+  },
+  {
+   "data": "2026-11-22",
+   "post": {
+    "tipo": "carosello",
+    "titolo": "C3 · Metodo Poli, 5 errori",
+    "immagini": [
+     "2026-11/c3-1.jpg",
+     "2026-11/c3-2.jpg",
+     "2026-11/c3-3.jpg",
+     "2026-11/c3-4.jpg",
+     "2026-11/c3-5.jpg",
+     "2026-11/c3-6.jpg",
+     "2026-11/c3-7.jpg"
+    ],
+    "caption": "Il terzo lo facciamo quasi tutti. Tu in quale ti riconosci? 👀\n\n5 errori che allungano la sessione (e cosa fare invece):\n1. Rileggere invece di ripetere a memoria\n2. Guardare subito la soluzione\n3. Ridursi agli ultimi giorni\n4. Non provare mai una simulazione d'esame\n5. Restare bloccati da soli per giorni\n\nSalva il post e riprendilo quando inizi a preparare il prossimo appello.\n\nE se un esame proprio non torna, su Ripeti al Poliba trovi un tutor che l'ha già passato. Link in bio.\n\n#poliba #politecnicodibari #metododistudio #sessioneesami #universitàbari #studiare"
+   },
+   "stories": [
+    "2026-11/g3-story-1.mp4",
+    "2026-11/g3-story-2.mp4",
+    "2026-11/g3-story-3.mp4"
+   ],
+   "storia_post": "2026-11/g3-post.mp4"
+  },
+  {
+   "data": "2026-11-23",
+   "post": {
+    "tipo": "reel",
+    "titolo": "C4 · Reel I 5 stadi",
+    "video": "2026-11/c4-reel.mp4",
+    "copertina": "2026-11/c4-cover.jpg",
+    "share_to_feed": true,
+    "caption": "Allo stadio 4 ci siamo arrivati tutti. 😅\nTu a che stadio sei? Scrivilo nei commenti.\n\nConsiglio da collega: non aspettare il −2. Prenota prima su ripetialpoliba.it (link in bio).\n\n#poliba #politecnicodibari #sessioneesami #vitadauniversitario #ingegneria"
+   },
+   "stories": [
+    "2026-11/g4-story-1.mp4",
+    "2026-11/g4-story-2.mp4",
+    "2026-11/g4-story-3.mp4"
+   ],
+   "storia_post": "2026-11/g4-post.mp4"
+  },
+  {
+   "data": "2026-11-24",
+   "post": {
+    "tipo": "carosello",
+    "titolo": "C6 · Carosello Analisi 1 sotto la lente",
+    "immagini": [
+     "2026-11/c6-1.jpg",
+     "2026-11/c6-2.jpg",
+     "2026-11/c6-3.jpg",
+     "2026-11/c6-4.jpg",
+     "2026-11/c6-5.jpg",
+     "2026-11/c6-6.jpg"
+    ],
+    "caption": "Analisi 1 sotto la lente 🔍\n\nNel post:\n→ gli argomenti chiave\n→ dove ci si blocca più spesso\n→ 3 regole per prepararla\n→ un esercizio da fare ogni giorno\n\nSalvalo per quando inizi a studiare e mandalo a chi la deve dare.\n\nSe un argomento proprio non torna, su Ripeti al Poliba trovi un tutor che Analisi 1 l'ha già passata. Lezioni individuali, online o in presenza. Link in bio.\n\n#poliba #politecnicodibari #analisi1 #ingegneria #sessioneesami"
+   },
+   "stories": [
+    "2026-11/g6-story-1.mp4",
+    "2026-11/g6-story-2.mp4",
+    "2026-11/g6-story-3.mp4"
+   ],
+   "storia_post": "2026-11/g6-post.mp4"
+  },
+  {
+   "data": "2026-11-25",
+   "post": {
+    "tipo": "reel",
+    "titolo": "C7 · Reel I 5 tipi di studenti in aula studio",
+    "video": "2026-11/c7-reel.mp4",
+    "copertina": "2026-11/c7-cover.jpg",
+    "share_to_feed": true,
+    "caption": "Ogni aula studio ne ha almeno uno. 😄\nTu quale sei? Scrivilo nei commenti 👇\n\nE se ti serve qualcuno che te lo spieghi, su Ripeti al Poliba trovi tutor che quell'esame l'hanno già passato. Link in bio.\n\n#poliba #politecnicodibari #aulastudio #vitadauniversitario #ingegneria"
+   },
+   "stories": [
+    "2026-11/g7-story-1.mp4",
+    "2026-11/g7-story-2.mp4",
+    "2026-11/g7-story-3.mp4"
+   ],
+   "storia_post": "2026-11/g7-post.mp4"
+  },
+  {
+   "data": "2026-11-26",
+   "post": {
+    "tipo": "foto",
+    "titolo": "C8 · Il richiamo attivo in 4 mosse",
+    "immagine": "2026-11/c8.jpg",
+    "caption": "Il metodo di studio da provare stasera: il richiamo attivo. 🧠\n\n1. Studia un argomento\n2. Chiudi libro e appunti\n3. Scrivi o spiega a voce quello che ricordi\n4. Controlla cosa manca e correggi\n\nPoi ripeti dopo qualche giorno. Ti allena a fare quello che chiede l'esame: tirare fuori le cose dalla memoria, non riconoscerle sulla pagina.\n\nSalva il post e provalo con il prossimo argomento.\n\nE se un argomento proprio non torna, su Ripeti al Poliba trovi un tutor che l'ha già passato. Link in bio.\n\n#poliba #politecnicodibari #metododistudio #studiare #ingegneria"
+   },
+   "stories": [
+    "2026-11/g8-story-1.mp4",
+    "2026-11/g8-story-2.mp4",
+    "2026-11/g8-story-3.mp4"
+   ],
+   "storia_post": "2026-11/g8-post.mp4"
+  },
+  {
+   "data": "2026-11-27",
+   "post": {
+    "tipo": "carosello",
+    "titolo": "C9 · Carosello La sessione in 4 settimane",
+    "immagini": [
+     "2026-11/c9-1.jpg",
+     "2026-11/c9-2.jpg",
+     "2026-11/c9-3.jpg",
+     "2026-11/c9-4.jpg",
+     "2026-11/c9-5.jpg",
+     "2026-11/c9-6.jpg",
+     "2026-11/c9-7.jpg"
+    ],
+    "caption": "Come arrivare all'appello senza maratone: la sessione in 4 settimane. 📅\n\nSettimana 1 · mappa e basi\nSettimana 2 · teoria ed esercizi\nSettimana 3 · testi d'esame\nSettimana 4 · simulazioni e ripasso\n\nE ogni domenica controlla dove sei arrivato e sistema la settimana dopo.\n\nSalva il post e mandalo a chi è in sessione con te.\n\nSei indietro? Su Ripeti al Poliba trovi un tutor che quell'esame l'ha già passato. Link in bio.\n\n#poliba #politecnicodibari #metododistudio #sessioneesami #pianodistudio"
+   },
+   "stories": [
+    "2026-11/g9-story-1.mp4",
+    "2026-11/g9-story-2.mp4",
+    "2026-11/g9-story-3.mp4"
+   ],
+   "storia_post": "2026-11/g9-post.mp4"
+  },
+  {
+   "data": "2026-11-28",
+   "post": {
+    "tipo": "carosello",
+    "titolo": "C13 · Carosello Informatica per l'ingegneria sotto la lente",
+    "immagini": [
+     "2026-11/c13-1.jpg",
+     "2026-11/c13-2.jpg",
+     "2026-11/c13-3.jpg",
+     "2026-11/c13-4.jpg",
+     "2026-11/c13-5.jpg",
+     "2026-11/c13-6.jpg"
+    ],
+    "caption": "Informatica per l'ingegneria sotto la lente 🔍\n\nNel post:\n→ gli argomenti chiave\n→ dove ci si blocca più spesso\n→ 3 regole per prepararla\n→ un esercizio da fare ogni giorno: seguire il codice a mano\n\nProgramma e linguaggio cambiano da corso a corso, ma questi consigli valgono per tutti.\n\nSalvalo e mandalo a chi la deve dare.\n\nSe il codice proprio non torna, su Ripeti al Poliba trovi un tutor che Informatica l'ha già passata. Lezioni individuali, online o in presenza. Link in bio.\n\n#poliba #politecnicodibari #informatica #programmazione #ingegneria #sessioneesami"
+   },
+   "stories": [
+    "2026-11/g13-story-1.mp4",
+    "2026-11/g13-story-2.mp4",
+    "2026-11/g13-story-3.mp4"
+   ],
+   "storia_post": "2026-11/g13-post.mp4"
+  },
+  {
+   "data": "2026-11-29",
+   "post": {
+    "tipo": "foto",
+    "titolo": "C11 · Online o in presenza",
+    "immagine": "2026-11/c11.jpg",
+    "caption": "Online o in presenza? Su Ripeti al Poliba puoi fare lezione in tutti e due i modi. 💻📍\n\n→ Online: ti colleghi da dove vuoi\n→ In presenza: il luogo lo sceglie il tutor\n\nIn tutti e due i casi le lezioni sono individuali e il pagamento è in contanti. Con il tutor parli nella chat diretta, anche per mandare file. Se cambi programma, sposti la lezione dalla tua area personale.\n\nPrenota dal link in bio.\n\n#poliba #politecnicodibari #ripetizioni #ingegneria #studentibari"
+   },
+   "stories": [
+    "2026-11/g11-story-1.mp4",
+    "2026-11/g11-story-2.mp4",
+    "2026-11/g11-story-3.mp4"
+   ],
+   "storia_post": "2026-11/g11-post.mp4"
+  },
+  {
+   "data": "2026-11-30",
+   "post": {
+    "tipo": "carosello",
+    "titolo": "C14 · Carosello Esonero di Analisi 1: e adesso?",
+    "immagini": [
+     "2026-11/c14-1.jpg",
+     "2026-11/c14-2.jpg",
+     "2026-11/c14-3.jpg",
+     "2026-11/c14-4.jpg",
+     "2026-11/c14-5.jpg",
+     "2026-11/c14-6.jpg"
+    ],
+    "caption": "Esonero di Analisi 1 fatto, voto in arrivo? 📝\n\nCome usare questi giorni:\n1. Scrivi subito dove ti sei bloccato\n2. Se è andato bene, non mollare: porta avanti il resto del programma\n3. Se non è andato come volevi, riparti dai punti deboli: l'appello è un'altra occasione\n4. Quando esce il voto, se c'è la visione della prova vai a vederla\n\nMandalo a chi ha fatto l'esonero con te.\n\nVuoi ripartire con qualcuno? Su Ripeti al Poliba prenoti un tutor che Analisi 1 l'ha già passata. Lezioni individuali, online o in presenza. Link in bio.\n\n#poliba #politecnicodibari #esonero #analisi1 #ingegneria #sessioneesami"
+   },
+   "stories": [
+    "2026-11/g14-story-1.mp4",
+    "2026-11/g14-story-2.mp4",
+    "2026-11/g14-story-3.mp4"
+   ],
+   "storia_post": "2026-11/g14-post.mp4"
+  },
+  {
+   "data": "2026-12-01",
+   "post": {
+    "tipo": "carosello",
+    "titolo": "C15 · Carosello Informatica: 5 errori che costano punti",
+    "immagini": [
+     "2026-11/c15-1.jpg",
+     "2026-11/c15-2.jpg",
+     "2026-11/c15-3.jpg",
+     "2026-11/c15-4.jpg",
+     "2026-11/c15-5.jpg",
+     "2026-11/c15-6.jpg",
+     "2026-11/c15-7.jpg"
+    ],
+    "caption": "5 errori che costano punti in Informatica per l'ingegneria 💻\n\n1. Scrivere codice prima di avere chiaro l'algoritmo\n2. Il ciclo che sbaglia di uno\n3. Variabili non inizializzate\n4. Confondere = e ==\n5. Non provare i casi limite\n\nValgono in qualsiasi linguaggio studi. In ogni slide trovi cosa fare invece.\n\nSalvalo per il prossimo esercizio e mandalo a chi la deve dare.\n\nSe il codice non torna, su Ripeti al Poliba trovi un tutor di Informatica che l'esame l'ha già passato. Link in bio.\n\n#poliba #politecnicodibari #informatica #programmazione #ingegneria"
+   },
+   "stories": [
+    "2026-11/g15-story-1.mp4",
+    "2026-11/g15-story-2.mp4",
+    "2026-11/g15-story-3.mp4"
+   ],
+   "storia_post": "2026-11/g15-post.mp4"
+  },
+  {
+   "data": "2026-12-02",
+   "post": {
+    "tipo": "carosello",
+    "titolo": "C16 · Carosello Come usare i vecchi testi d'esame",
+    "immagini": [
+     "2026-11/c16-1.jpg",
+     "2026-11/c16-2.jpg",
+     "2026-11/c16-3.jpg",
+     "2026-11/c16-4.jpg",
+     "2026-11/c16-5.jpg",
+     "2026-11/c16-6.jpg",
+     "2026-11/c16-7.jpg"
+    ],
+    "caption": "Come usare i vecchi testi d'esame, senza limitarti a leggerli 📄\n\n1. Sfogliali all'inizio: ti dicono cosa conta\n2. Risolvili senza guardare la soluzione\n3. Fai almeno una prova con il cronometro\n4. Informatica: prima l'algoritmo, poi il codice\n5. Analisi 1: dividi gli esercizi per tipo\n\nSalvalo e mandalo a chi deve dare Informatica o Analisi 1 con te.\n\nUn esercizio proprio non torna? Su Ripeti al Poliba trovi un tutor che quell'esame l'ha già passato. Lezioni individuali, online o in presenza. Link in bio.\n\n#poliba #politecnicodibari #metododistudio #sessioneesami #analisi1 #informatica"
+   },
+   "stories": [
+    "2026-11/g16-story-1.mp4",
+    "2026-11/g16-story-2.mp4",
+    "2026-11/g16-story-3.mp4"
+   ],
+   "storia_post": "2026-11/g16-post.mp4"
+  },
+  {
+   "data": "2026-12-03",
+   "post": {
+    "tipo": "carosello",
+    "titolo": "C17 · Carosello Una lezione di Informatica per l'ingegneria: come funziona",
+    "immagini": [
+     "2026-11/c17-1.jpg",
+     "2026-11/c17-2.jpg",
+     "2026-11/c17-3.jpg",
+     "2026-11/c17-4.jpg",
+     "2026-11/c17-5.jpg",
+     "2026-11/c17-6.jpg",
+     "2026-11/c17-7.jpg"
+    ],
+    "caption": "Come funziona una lezione di Informatica per l'ingegneria su Ripeti al Poliba 💻\n\n1. Prenoti in 3 passaggi: materia, giorno e orario, email\n2. Prima della lezione mandi al tutor l'esercizio in chat, anche come file\n3. Online o in presenza: il luogo lo sceglie il tutor\n4. La lezione è individuale: le domande le fai tu\n5. Paghi in contanti e, se cambi programma, sposti la lezione dalla tua area personale\n\nMandalo a chi deve dare Informatica con te.\n\nPrenota dal link in bio.\n\n#poliba #politecnicodibari #informatica #programmazione #ingegneria #ripetizioni"
+   },
+   "stories": [
+    "2026-11/g17-story-1.mp4",
+    "2026-11/g17-story-2.mp4",
+    "2026-11/g17-story-3.mp4"
+   ],
+   "storia_post": "2026-11/g17-post.mp4"
+  },
+  {
+   "data": "2026-12-04",
+   "post": {
+    "tipo": "carosello",
+    "titolo": "C18 · Carosello Informatica: dal testo dell'esercizio all'algoritmo in 4 passi",
+    "immagini": [
+     "2026-12/c18-1.jpg",
+     "2026-12/c18-2.jpg",
+     "2026-12/c18-3.jpg",
+     "2026-12/c18-4.jpg",
+     "2026-12/c18-5.jpg",
+     "2026-12/c18-6.jpg",
+     "2026-12/c18-7.jpg"
+    ],
+    "caption": "Dal testo dell'esercizio all'algoritmo, in 4 passi 💻\n\n1. Cosa entra e cosa esce: trova nella traccia i dati e il risultato\n2. Risolvilo prima a mano, con pochi numeri\n3. Scrivi i passi in pseudocodice o con un diagramma di flusso\n4. Provalo con i casi limite, prima di scrivere il codice\n\nNell'esempio: trovare il più grande tra N numeri. Valgono in qualsiasi linguaggio studi.\n\nSalvalo per il prossimo esercizio e mandalo a chi deve dare Informatica.\n\nSe ti blocchi sulla traccia, su Ripeti al Poliba trovi un tutor di Informatica che l'esame l'ha già passato. Link in bio.\n\n#poliba #politecnicodibari #informatica #programmazione #ingegneria #algoritmi"
+   },
+   "stories": [
+    "2026-12/g18-story-1.mp4",
+    "2026-12/g18-story-2.mp4",
+    "2026-12/g18-story-3.mp4"
+   ],
+   "storia_post": "2026-12/g18-post.mp4"
+  },
+  {
+   "data": "2026-12-05",
+   "post": {
+    "tipo": "carosello",
+    "titolo": "C19 · Carosello Analisi 1: i limiti notevoli in una pagina",
+    "immagini": [
+     "2026-12/c19-1.jpg",
+     "2026-12/c19-2.jpg",
+     "2026-12/c19-3.jpg",
+     "2026-12/c19-4.jpg",
+     "2026-12/c19-5.jpg",
+     "2026-12/c19-6.jpg",
+     "2026-12/c19-7.jpg"
+    ],
+    "caption": "I limiti notevoli di Analisi 1, in una pagina 📐\n\nNel post:\n→ quelli con seno e coseno\n→ quelli con esponenziali e logaritmi\n→ il numero e e le forme del tipo 1^∞\n→ il trucco per usarli con 3x, x² e simili\n→ 2 errori che costano punti\n\nSalvalo per il prossimo esercizio e mandalo a chi deve dare Analisi 1.\n\nSe i limiti proprio non tornano, su Ripeti al Poliba trovi un tutor di Analisi 1 che l'esame l'ha già passato. Lezioni individuali, online o in presenza. Link in bio.\n\n#poliba #politecnicodibari #analisi1 #limiti #matematica #ingegneria"
+   },
+   "stories": [
+    "2026-12/g19-story-1.mp4",
+    "2026-12/g19-story-2.mp4",
+    "2026-12/g19-story-3.mp4"
+   ],
+   "storia_post": "2026-12/g19-post.mp4"
+  },
+  {
+   "data": "2026-12-06",
+   "post": {
+    "tipo": "foto",
+    "titolo": "C20 · Post Metodo Poli: rifare un esercizio sbagliato in 4 mosse",
+    "immagine": "2026-12/c20.jpg",
+    "caption": "Buon San Nicola! 🎁 Se oggi ti avanza mezz'ora, usala così: riprendi un esercizio che ti è venuto sbagliato e rifallo in 4 mosse ✍️\n\n1. Trova il punto: il passaggio esatto in cui si è rotto il ragionamento\n2. Capisci perché: un conto, una regola che non ricordavi o il metodo\n3. Rifallo da zero, senza guardare la soluzione\n4. Riprova dopo qualche giorno, anche su un esercizio simile\n\nE tieni un quaderno degli errori: prima dell'appello è il ripasso più utile che hai.\n\nVale per Analisi 1, anche per gli esercizi dell'esonero, e per Informatica: un limite che non torna o un ciclo che sbaglia di uno.\n\nSalvalo e mandalo a chi deve dare Analisi 1 o Informatica con te.\n\nSe lo stesso errore torna sempre, su Ripeti al Poliba trovi un tutor che l'esame l'ha già passato. Lezioni individuali, online o in presenza. Link in bio.\n\n#poliba #politecnicodibari #metododistudio #analisi1 #informatica #ingegneria"
+   },
+   "stories": [
+    "2026-12/g20-story-1.mp4",
+    "2026-12/g20-story-2.mp4",
+    "2026-12/g20-story-3.mp4"
+   ],
+   "storia_post": "2026-12/g20-post.mp4"
+  },
+  {
+   "data": "2026-12-07",
+   "post": {
+    "tipo": "carosello",
+    "titolo": "C21 · Carosello Analisi 1: lo studio di funzione, la scaletta completa",
+    "immagini": [
+     "2026-12/c21-1.jpg",
+     "2026-12/c21-2.jpg",
+     "2026-12/c21-3.jpg",
+     "2026-12/c21-4.jpg",
+     "2026-12/c21-5.jpg",
+     "2026-12/c21-6.jpg",
+     "2026-12/c21-7.jpg"
+    ],
+    "caption": "Lo studio di funzione di Analisi 1, con la scaletta completa 📈\n\n1. Dominio\n2. Simmetrie: pari o dispari\n3. Intersezioni con gli assi e segno\n4. Limiti agli estremi e asintoti\n5. Derivata prima: dove cresce, massimi e minimi\n6. Derivata seconda: concavità e flessi\n7. Il grafico, che deve tornare con tutto il resto\n\nNel post trovi anche le formule degli asintoti e 2 errori che costano punti.\n\nSalvalo per il prossimo esercizio e mandalo a chi deve dare Analisi 1.\n\nSe lo studio di funzione proprio non torna, su Ripeti al Poliba trovi un tutor di Analisi 1 che l'esame l'ha già passato. Lezioni individuali, online o in presenza. Link in bio.\n\n#poliba #politecnicodibari #analisi1 #studiodifunzione #matematica #ingegneria"
+   },
+   "stories": [
+    "2026-12/g21-story-1.mp4",
+    "2026-12/g21-story-2.mp4",
+    "2026-12/g21-story-3.mp4"
+   ],
+   "storia_post": "2026-12/g21-post.mp4"
+  },
+  {
+   "data": "2026-12-08",
+   "post": {
+    "tipo": "foto",
+    "titolo": "C22 · Post Ponte dell'Immacolata: mezza giornata di Analisi 1",
+    "immagine": "2026-12/c22.jpg",
+    "caption": "Ponte dell'Immacolata: mattina di Analisi 1, pomeriggio libero ☀️\n\nMezza giornata basta, se la usi bene:\n1. A memoria: scrivi limiti notevoli e derivate fondamentali senza guardare, poi controlla\n2. Un esercizio intero: prendi uno studio di funzione da un vecchio testo d'esame e fallo senza soluzione\n3. Una pausa vera, lontano dal telefono\n4. Segna i dubbi: i passaggi dove ti sei bloccato sono quelli da chiarire in settimana\n\nPoi chiudi il quaderno e goditi il ponte.\n\nSalvalo e mandalo a chi deve dare Analisi 1.\n\nSe i dubbi sono tanti, su Ripeti al Poliba trovi un tutor di Analisi 1 che l'esame l'ha già passato. Lezioni individuali, online o in presenza. Link in bio.\n\n#poliba #politecnicodibari #analisi1 #metodostudio #ingegneria #immacolata"
+   },
+   "stories": [
+    "2026-12/g22-story-1.mp4",
+    "2026-12/g22-story-2.mp4",
+    "2026-12/g22-story-3.mp4"
+   ],
+   "storia_post": "2026-12/g22-post.mp4"
+  },
+  {
+   "data": "2026-12-09",
+   "post": {
+    "tipo": "reel",
+    "titolo": "C23 · Reel Analisi 1: le derivate fondamentali in 20 secondi",
+    "video": "2026-12/c23-reel.mp4",
+    "copertina": "2026-12/c23-cover.jpg",
+    "share_to_feed": true,
+    "caption": "Le derivate fondamentali di Analisi 1, in 20 secondi ⏱️\n\nFermalo dove ti serve:\n→ potenze e radici\n→ esponenziali e logaritmi\n→ seno, coseno e tangente\n→ le funzioni inverse\n→ prodotto, quoziente e regola della catena\n\nSalvalo per il prossimo esercizio e mandalo a chi deve dare Analisi 1.\n\nSe le derivate proprio non tornano, su Ripeti al Poliba trovi un tutor di Analisi 1 che l'esame l'ha già passato. Lezioni individuali, online o in presenza. Link in bio.\n\n#poliba #politecnicodibari #analisi1 #derivate #matematica #ingegneria"
+   },
+   "stories": [
+    "2026-12/g23-story-1.mp4",
+    "2026-12/g23-story-2.mp4",
+    "2026-12/g23-story-3.mp4"
+   ],
+   "storia_post": "2026-12/g23-post.mp4"
+  },
+  {
+   "data": "2026-12-10",
+   "post": {
+    "tipo": "carosello",
+    "titolo": "C24 · Carosello Una lezione di Analisi 1: come funziona",
+    "immagini": [
+     "2026-12/c24-1.jpg",
+     "2026-12/c24-2.jpg",
+     "2026-12/c24-3.jpg",
+     "2026-12/c24-4.jpg",
+     "2026-12/c24-5.jpg",
+     "2026-12/c24-6.jpg",
+     "2026-12/c24-7.jpg"
+    ],
+    "caption": "Come funziona una lezione di Analisi 1 su Ripeti al Poliba 📐\n\n1. Prenoti in 3 passaggi: materia, giorno e orario, email\n2. Prima della lezione mandi al tutor l'esercizio e i tuoi passaggi in chat, anche come file\n3. Online o in presenza: il luogo lo sceglie il tutor\n4. La lezione è individuale: le domande le fai tu\n5. Paghi in contanti e, se cambi programma, sposti la lezione dalla tua area personale\n\nMandalo a chi deve dare Analisi 1 con te.\n\nPrenota dal link in bio.\n\n#poliba #politecnicodibari #analisi1 #matematica #ingegneria #ripetizioni"
+   },
+   "stories": [
+    "2026-12/g24-story-1.mp4",
+    "2026-12/g24-story-2.mp4",
+    "2026-12/g24-story-3.mp4"
+   ],
+   "storia_post": "2026-12/g24-post.mp4"
+  },
+  {
+   "data": "2026-12-11",
+   "post": {
+    "tipo": "carosello",
+    "titolo": "C25 · Carosello Analisi 1: integrali, per parti o per sostituzione?",
+    "immagini": [
+     "2026-12/c25-1.jpg",
+     "2026-12/c25-2.jpg",
+     "2026-12/c25-3.jpg",
+     "2026-12/c25-4.jpg",
+     "2026-12/c25-5.jpg",
+     "2026-12/c25-6.jpg",
+     "2026-12/c25-7.jpg"
+    ],
+    "caption": "Integrali di Analisi 1: per parti o per sostituzione? ✍️\n\nPrima di scegliere, 3 domande in ordine:\n1. È immediato? Confrontalo con la tabella degli integrali fondamentali\n2. C'è una funzione e, fuori, la sua derivata? Sostituzione\n3. È un prodotto di funzioni diverse, come x·eˣ o x·sin x? Per parti\n\nNel post trovi le due regole, un esempio per ciascuna, chi derivare nel metodo per parti e 2 errori che costano punti.\n\nAlla fine deriva il risultato: se ritrovi la funzione di partenza, è giusto.\n\nSalvalo per il prossimo esercizio e mandalo a chi deve dare Analisi 1.\n\nSe gli integrali proprio non tornano, su Ripeti al Poliba trovi un tutor di Analisi 1 che l'esame l'ha già passato. Lezioni individuali, online o in presenza. Link in bio.\n\n#poliba #politecnicodibari #analisi1 #integrali #matematica #ingegneria"
+   },
+   "stories": [
+    "2026-12/g25-story-1.mp4",
+    "2026-12/g25-story-2.mp4",
+    "2026-12/g25-story-3.mp4"
+   ],
+   "storia_post": "2026-12/g25-post.mp4"
+  },
+  {
+   "data": "2026-12-12",
+   "post": {
+    "tipo": "carosello",
+    "titolo": "C12 · Carosello Fisica 1 sotto la lente",
+    "immagini": [
+     "2026-11/c12-1.jpg",
+     "2026-11/c12-2.jpg",
+     "2026-11/c12-3.jpg",
+     "2026-11/c12-4.jpg",
+     "2026-11/c12-5.jpg",
+     "2026-11/c12-6.jpg"
+    ],
+    "caption": "Fisica 1 sotto la lente 🔍\n\nNel post:\n→ gli argomenti chiave\n→ dove ci si blocca più spesso\n→ 3 regole per prepararla\n→ un esercizio da fare ogni giorno\n\nSalvalo per quando inizi a studiare e mandalo a chi la deve dare.\n\nSe un argomento proprio non torna, su Ripeti al Poliba trovi un tutor che Fisica 1 l'ha già passata. Lezioni individuali, online o in presenza. Link in bio.\n\n#poliba #politecnicodibari #fisica1 #ingegneria #sessioneesami"
+   },
+   "stories": [
+    "2026-11/g12-story-1.mp4",
+    "2026-11/g12-story-2.mp4",
+    "2026-11/g12-story-3.mp4"
+   ],
+   "storia_post": "2026-11/g12-post.mp4"
+  },
+  {
+   "data": "2026-12-13",
+   "post": {
+    "tipo": "foto",
+    "titolo": "C26 · Post Metodo Poli: feste con l'appello dopo, un piano leggero",
+    "immagine": "2026-12/c26.jpg",
+    "caption": "Le feste arrivano e l'appello viene dopo? Ecco un piano leggero per arrivarci pronto, senza rinunciare alle vacanze 🎄\n\n1. Scegli i giorni: prima che inizino le feste, segna sul calendario quelli di studio e quelli liberi\n2. La mattina si studia: un blocco fisso, sempre alla stessa ora. Il pomeriggio è tuo\n3. Un obiettivo al giorno: un argomento o un tipo di esercizio, scelto la sera prima\n4. Una prova d'esame a fine feste: un vecchio testo, con il tempo, per capire a che punto sei\n\nNei giorni di festa stacca davvero: il piano funziona anche perché è leggero.\n\nVale per Informatica per l'ingegneria, Analisi 1 e Fisica 1.\n\nSalvalo e mandalo a chi ha un appello dopo le feste.\n\nSe un argomento proprio non torna, su Ripeti al Poliba trovi un tutor che l'esame l'ha già passato. Lezioni individuali, online o in presenza. Link in bio.\n\n#poliba #politecnicodibari #metododistudio #sessioneesami #ingegneria #natale"
+   },
+   "stories": [
+    "2026-12/g26-story-1.mp4",
+    "2026-12/g26-story-2.mp4",
+    "2026-12/g26-story-3.mp4"
+   ],
+   "storia_post": "2026-12/g26-post.mp4"
+  },
+  {
+   "data": "2026-12-14",
+   "post": {
+    "tipo": "carosello",
+    "titolo": "C27 · Carosello Informatica: array e funzioni, gli errori tipici",
+    "immagini": [
+     "2026-12/c27-1.jpg",
+     "2026-12/c27-2.jpg",
+     "2026-12/c27-3.jpg",
+     "2026-12/c27-4.jpg",
+     "2026-12/c27-5.jpg",
+     "2026-12/c27-6.jpg",
+     "2026-12/c27-7.jpg"
+    ],
+    "caption": "Array e funzioni in Informatica per l'ingegneria: gli errori tipici 💻\n\n4 errori che costano punti:\n1. L'indice fuori dall'array: con N elementi, se l'indice parte da 0 l'ultimo è N − 1\n2. Confondere indice e valore: i è la posizione, a[i] è il valore\n3. La funzione che scrive il risultato invece di restituirlo\n4. Il risultato che si perde: chiami la funzione ma non salvi il valore\n\nNel post trovi un esempio in pseudocodice per ciascuno e il controllo in 5 domande da fare prima di consegnare. Valgono in qualsiasi linguaggio studi.\n\nSalvalo per il prossimo esercizio e mandalo a chi deve dare Informatica per l'ingegneria.\n\nSe il codice proprio non torna, su Ripeti al Poliba trovi un tutor di Informatica che l'esame l'ha già passato. Lezioni individuali, online o in presenza. Link in bio.\n\n#poliba #politecnicodibari #informatica #programmazione #ingegneria #sessioneesami"
+   },
+   "stories": [
+    "2026-12/g27-story-1.mp4",
+    "2026-12/g27-story-2.mp4",
+    "2026-12/g27-story-3.mp4"
+   ],
+   "storia_post": "2026-12/g27-post.mp4"
+  },
+  {
+   "data": "2026-12-16",
+   "post": {
+    "tipo": "foto",
+    "titolo": "C29 · Post Prenota prima delle feste (Informatica, Analisi 1, Fisica 1)",
+    "immagine": "2026-12/c29.jpg",
+    "caption": "Un argomento che non torna e l'appello dopo le feste? Chiariscilo adesso, prima che inizino 🎄\n\nSu Ripeti al Poliba funziona così:\n1. Prenoti in 3 passaggi: materia, giorno e orario, email\n2. Prima della lezione mandi al tutor l'esercizio e i tuoi dubbi in chat, anche come file\n3. Online o in presenza: il luogo lo sceglie il tutor\n4. La lezione è individuale: le domande le fai tu\n5. Paghi in contanti e, se cambi programma, sposti la lezione dalla tua area personale\n\nVale per Informatica per l'ingegneria, Analisi 1 e Fisica 1, con un tutor che l'esame l'ha già passato.\n\nMandalo a chi ha un appello dopo le feste.\n\nPrenota dal link in bio.\n\n#poliba #politecnicodibari #ingegneria #sessioneesami #analisi1 #fisica1 #informatica"
+   },
+   "stories": [
+    "2026-12/g29-story-1.mp4",
+    "2026-12/g29-story-2.mp4",
+    "2026-12/g29-story-3.mp4"
+   ],
+   "storia_post": "2026-12/g29-post.mp4"
+  },
+  {
+   "data": "2026-12-17",
+   "post": {
+    "tipo": "carosello",
+    "titolo": "C30 · Carosello Analisi 1: 5 errori che costano punti allo scritto",
+    "immagini": [
+     "2026-12/c30-1.jpg",
+     "2026-12/c30-2.jpg",
+     "2026-12/c30-3.jpg",
+     "2026-12/c30-4.jpg",
+     "2026-12/c30-5.jpg",
+     "2026-12/c30-6.jpg",
+     "2026-12/c30-7.jpg",
+     "2026-12/c30-8.jpg"
+    ],
+    "caption": "Analisi 1: 5 errori che costano punti allo scritto ✍️\n\n1. Moltiplicare per il denominatore in una disequazione fratta: il segno va studiato\n2. Scrivere √(x²) = x: in realtà è |x|\n3. Le proprietà inventate, come ln(a + b) = ln a + ln b\n4. De l'Hôpital senza controllare che la forma sia 0/0 o ∞/∞\n5. sin x ~ x dentro una differenza: lì serve Taylor\n\nNel post trovi un esempio per ciascuno, la versione giusta e il controllo in 5 domande da fare prima di consegnare.\n\nSalvalo per il prossimo esercizio e mandalo a chi deve dare Analisi 1.\n\nSe gli esercizi proprio non tornano, su Ripeti al Poliba trovi un tutor di Analisi 1 che l'esame l'ha già passato. Lezioni individuali, online o in presenza. Link in bio.\n\n#poliba #politecnicodibari #analisi1 #matematica #ingegneria #sessioneesami"
+   },
+   "stories": [
+    "2026-12/g30-story-1.mp4",
+    "2026-12/g30-story-2.mp4",
+    "2026-12/g30-story-3.mp4"
+   ],
+   "storia_post": "2026-12/g30-post.mp4"
+  },
+  {
+   "data": "2026-12-18",
+   "post": {
+    "tipo": "carosello",
+    "titolo": "C28 · Carosello Fisica 1: il diagramma delle forze in 4 passi",
+    "immagini": [
+     "2026-12/c28-1.jpg",
+     "2026-12/c28-2.jpg",
+     "2026-12/c28-3.jpg",
+     "2026-12/c28-4.jpg",
+     "2026-12/c28-5.jpg",
+     "2026-12/c28-6.jpg",
+     "2026-12/c28-7.jpg"
+    ],
+    "caption": "Il diagramma delle forze di Fisica 1, in 4 passi ✏️\n\nÈ il primo passo di quasi ogni esercizio di dinamica:\n1. Isola il corpo: disegnalo da solo, staccato dal resto\n2. Prima il peso: m·g, verticale verso il basso\n3. Poi i contatti: una forza per ogni cosa che tocca il corpo (normale, attrito, tensione)\n4. Scegli gli assi e scomponi, poi scrivi la seconda legge di Newton asse per asse\n\nNel post trovi l'esempio del blocco sul piano inclinato, le equazioni lungo x e lungo y e 3 errori che costano punti.\n\nSalvalo per il prossimo esercizio e mandalo a chi deve dare Fisica 1.\n\nSe le forze proprio non tornano, su Ripeti al Poliba trovi un tutor di Fisica 1 che l'esame l'ha già passato. Lezioni individuali, online o in presenza. Link in bio.\n\n#poliba #politecnicodibari #fisica1 #dinamica #ingegneria #sessioneesami"
+   },
+   "stories": [
+    "2026-12/g28-story-1.mp4",
+    "2026-12/g28-story-2.mp4",
+    "2026-12/g28-story-3.mp4"
+   ],
+   "storia_post": "2026-12/g28-post.mp4",
+   "nota": "Previsto il 15/12 e non pubblicato quel giorno: recuperato il 18/12."
+  },
+  {
+   "data": "2026-12-19",
+   "post": {
+    "tipo": "carosello",
+    "titolo": "C31 · Carosello Fisica 1: forze o energia? Quando conviene la conservazione",
+    "immagini": [
+     "2026-12/c31-1.jpg",
+     "2026-12/c31-2.jpg",
+     "2026-12/c31-3.jpg",
+     "2026-12/c31-4.jpg",
+     "2026-12/c31-5.jpg",
+     "2026-12/c31-6.jpg",
+     "2026-12/c31-7.jpg",
+     "2026-12/c31-8.jpg"
+    ],
+    "caption": "Forze o energia? In Fisica 1 la scelta giusta accorcia l'esercizio ⚡\n\nPrima di partire, chiediti cosa vuole il testo:\n1. Una velocità o un'altezza? Prova con l'energia\n2. Un percorso curvo, come uno scivolo o un pendolo? Energia: senza attrito contano solo le quote\n3. Il tempo o l'accelerazione? Forze e leggi del moto\n4. Una forza, come la tensione o la normale? Newton\n\nNel post trovi il lavoro, l'energia cinetica, la conservazione, l'esempio dello scivolo e 3 errori che costano punti.\n\nSalvalo per il prossimo esercizio e mandalo a chi deve dare Fisica 1.\n\nSe gli esercizi proprio non tornano, su Ripeti al Poliba trovi un tutor di Fisica 1 che l'esame l'ha già passato. Lezioni individuali, online o in presenza. Link in bio.\n\n#poliba #politecnicodibari #fisica1 #energia #ingegneria #sessioneesami"
+   },
+   "stories": [
+    "2026-12/g31-story-1.mp4",
+    "2026-12/g31-story-2.mp4",
+    "2026-12/g31-story-3.mp4"
+   ],
+   "storia_post": "2026-12/g31-post.mp4"
+  },
+  {
+   "data": "2026-12-20",
+   "post": {
+    "tipo": "carosello",
+    "titolo": "C32 · Carosello Una lezione di Fisica 1: come funziona",
+    "immagini": [
+     "2026-12/c32-1.jpg",
+     "2026-12/c32-2.jpg",
+     "2026-12/c32-3.jpg",
+     "2026-12/c32-4.jpg",
+     "2026-12/c32-5.jpg",
+     "2026-12/c32-6.jpg",
+     "2026-12/c32-7.jpg"
+    ],
+    "caption": "Come funziona una lezione di Fisica 1 su Ripeti al Poliba ⚙️\n\n1. Prenoti in 3 passaggi: materia, giorno e orario, email\n2. Prima della lezione mandi al tutor l'esercizio, i tuoi passaggi e il diagramma delle forze in chat, anche come file\n3. Online o in presenza: il luogo lo sceglie il tutor\n4. La lezione è individuale: le domande le fai tu\n5. Paghi in contanti e, se cambi programma, sposti la lezione dalla tua area personale\n\nMandalo a chi deve dare Fisica 1 con te.\n\nPrenota dal link in bio.\n\n#poliba #politecnicodibari #fisica1 #fisica #ingegneria #ripetizioni"
+   },
+   "stories": [
+    "2026-12/g32-story-1.mp4",
+    "2026-12/g32-story-2.mp4",
+    "2026-12/g32-story-3.mp4"
+   ],
+   "storia_post": "2026-12/g32-post.mp4"
+  },
+  {
+   "data": "2026-12-21",
+   "post": {
+    "tipo": "carosello",
+    "titolo": "C33 · Carosello Informatica: esegui il codice a mano con la tabella delle variabili",
+    "immagini": [
+     "2026-12/c33-1.jpg",
+     "2026-12/c33-2.jpg",
+     "2026-12/c33-3.jpg",
+     "2026-12/c33-4.jpg",
+     "2026-12/c33-5.jpg",
+     "2026-12/c33-6.jpg",
+     "2026-12/c33-7.jpg"
+    ],
+    "caption": "Il codice non fa quello che dovrebbe? Eseguilo a mano, con la tabella delle variabili 🔍\n\n1. Scegli dati piccoli: 3 elementi bastano\n2. Fai una colonna per ogni variabile, più una per la condizione\n3. Scrivi una riga per ogni giro del ciclo e aggiorna solo quello che cambia\n4. Confronta con il risultato atteso: la prima riga che non torna ti dice dov'è l'errore\n\nNel post trovi l'esempio completo in pseudocodice e un errore scovato riga per riga. Vale in qualsiasi linguaggio studi.\n\nSalvalo per il prossimo esercizio e mandalo a chi deve dare Informatica per l'ingegneria.\n\nSe il codice proprio non torna, su Ripeti al Poliba trovi un tutor di Informatica per l'ingegneria che l'esame l'ha già passato. Lezioni individuali, online o in presenza. Link in bio.\n\n#poliba #politecnicodibari #informatica #programmazione #ingegneria #sessioneesami"
+   },
+   "stories": [
+    "2026-12/g33-story-1.mp4",
+    "2026-12/g33-story-2.mp4",
+    "2026-12/g33-story-3.mp4"
+   ],
+   "storia_post": "2026-12/g33-post.mp4"
+  },
+  {
+   "data": "2026-12-22",
+   "post": {
+    "tipo": "carosello",
+    "titolo": "C34 · Carosello Analisi 1: gli sviluppi di Taylor da sapere, in una pagina",
+    "immagini": [
+     "2026-12/c34-1.jpg",
+     "2026-12/c34-2.jpg",
+     "2026-12/c34-3.jpg",
+     "2026-12/c34-4.jpg",
+     "2026-12/c34-5.jpg",
+     "2026-12/c34-6.jpg",
+     "2026-12/c34-7.jpg"
+    ],
+    "caption": "Gli sviluppi di Taylor di Analisi 1, in una pagina 📐\n\nPer x → 0, i quattro da sapere a memoria:\n1. eˣ = 1 + x + x²/2 + x³/6 + o(x³)\n2. ln(1 + x) = x − x²/2 + x³/3 + o(x³)\n3. sin x = x − x³/6 + o(x³)\n4. cos x = 1 − x²/2 + x⁴/24 + o(x⁴)\n\nNel post trovi anche tangente, arcotangente e potenze, un limite risolto passo per passo e 2 errori che costano punti.\n\nSalvalo per il prossimo esercizio e mandalo a chi deve dare Analisi 1.\n\nSe i limiti proprio non tornano, su Ripeti al Poliba trovi un tutor di Analisi 1 che l'esame l'ha già passato. Lezioni individuali, online o in presenza. Link in bio.\n\n#poliba #politecnicodibari #analisi1 #taylor #ingegneria #sessioneesami"
+   },
+   "stories": [
+    "2026-12/g34-story-1.mp4",
+    "2026-12/g34-story-2.mp4",
+    "2026-12/g34-story-3.mp4"
+   ],
+   "storia_post": "2026-12/g34-post.mp4"
+  },
+  {
+   "data": "2026-12-23",
+   "post": {
+    "tipo": "carosello",
+    "titolo": "C35 · Carosello Fisica 1: il moto del proiettile in 4 passi",
+    "immagini": [
+     "2026-12/c35-1.jpg",
+     "2026-12/c35-2.jpg",
+     "2026-12/c35-3.jpg",
+     "2026-12/c35-4.jpg",
+     "2026-12/c35-5.jpg",
+     "2026-12/c35-6.jpg",
+     "2026-12/c35-7.jpg",
+     "2026-12/c35-8.jpg"
+    ],
+    "caption": "Il moto del proiettile in Fisica 1, in 4 passi 🎯\n\nSembra un moto solo, ma sono due:\n1. Scegli gli assi: origine nel punto di lancio, y verso l'alto\n2. Scomponi la velocità iniziale: v₀ cos θ in orizzontale, v₀ sin θ in verticale\n3. Tratta i due moti separati: in orizzontale la velocità è costante, in verticale l'accelerazione è −g\n4. Il tempo li collega: trovalo da un'equazione e usalo nell'altra\n\nNel post trovi l'esempio completo, un pallone lanciato a 20 m/s a 30°, e 3 errori che costano punti.\n\nSalvalo per il prossimo esercizio e mandalo a chi deve dare Fisica 1.\n\nSe gli esercizi proprio non tornano, su Ripeti al Poliba trovi un tutor di Fisica 1 che l'esame l'ha già passato. Lezioni individuali, online o in presenza. Link in bio.\n\n#poliba #politecnicodibari #fisica1 #cinematica #ingegneria #sessioneesami"
+   },
+   "stories": [
+    "2026-12/g35-story-1.mp4",
+    "2026-12/g35-story-2.mp4",
+    "2026-12/g35-story-3.mp4"
+   ],
+   "storia_post": "2026-12/g35-post.mp4"
+  },
+  {
+   "data": "2026-12-24",
+   "post": {
+    "tipo": "foto",
+    "titolo": "C36 · Post Metodo Poli: 4 righe prima di chiudere i libri (Vigilia di Natale)",
+    "immagine": "2026-12/c36.jpg",
+    "caption": "Stai per chiudere i libri per le feste? Prima scrivi 4 righe su un foglio, poi stacca davvero 🎄\n\n1. Fin dove sei arrivato: l'ultimo argomento che sai rifare da solo\n2. Cosa non torna: il passaggio preciso, non il capitolo intero\n3. Il prossimo esercizio: uno solo, già scelto\n4. Quando riparti: giorno e ora\n\nQuando riapri il quaderno non devi decidere niente: leggi il foglio e inizi.\n\nL'esempio nel post è di Analisi 1, ma funziona anche per Fisica 1 e Informatica per l'ingegneria.\n\nSalvalo e mandalo a chi ha un appello dopo le feste.\n\nSe è la riga 2 a riempirsi, su Ripeti al Poliba trovi un tutor che l'esame l'ha già passato. Lezioni individuali, online o in presenza. Link in bio.\n\nBuona Vigilia!\n\n#poliba #politecnicodibari #metododistudio #analisi1 #ingegneria #sessioneesami"
+   },
+   "stories": [
+    "2026-12/g36-story-1.mp4",
+    "2026-12/g36-story-2.mp4",
+    "2026-12/g36-story-3.mp4"
+   ],
+   "storia_post": "2026-12/g36-post.mp4"
   }
+ ],
+ "orari": {
+  "post": "12:00",
+  "storia_post": "subito dopo il post",
+  "stories": "circa 13:20 (1 ora e 20 dopo il post)"
+ }
 }
