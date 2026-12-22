@@ -721,6 +721,21 @@
     "2026-12/g36-story-3.mp4"
    ],
    "storia_post": "2026-12/g36-post.mp4"
+  },
+  {
+   "data": "2026-12-25",
+   "post": {
+    "tipo": "foto",
+    "titolo": "C37 · Post Analisi 1: l'albero di Natale con y = |x| (Natale)",
+    "immagine": "2026-12/c37.jpg",
+    "caption": "Buon Natale da Ripeti al Poliba! 🎄\n\nOggi i libri restano chiusi. Ma se ti va di giocare con un grafico, l'albero lo disegni partendo da una funzione sola: y = |x|.\n\n1. Ribalta: y = −|x|, la V diventa un tetto\n2. Stringi: y = −2|x|, il tetto diventa più ripido\n3. Alza: y = 13 − 2|x|, la punta sale a quota 13\n\nRipeti con 11 (per |x| ≤ 3) e con 9 (per |x| ≤ 4) e hai i tre rami. La stella è il vertice (0, 13).\n\nSono le trasformazioni dei grafici di Analisi 1: −f(x) ribalta il grafico, 2·f(x) lo allunga in verticale, f(x) + 13 lo sposta in alto. E l'ordine conta: prima moltiplichi, poi alzi.\n\nSalvalo e mandalo a chi deve dare Analisi 1.\n\nQuando riparti, se un grafico proprio non torna, su Ripeti al Poliba trovi un tutor di Analisi 1 che l'esame l'ha già passato. Lezioni individuali, online o in presenza. Link in bio.\n\n#poliba #politecnicodibari #analisi1 #grafici #ingegneria #natale"
+   },
+   "stories": [
+    "2026-12/g37-story-1.mp4",
+    "2026-12/g37-story-2.mp4",
+    "2026-12/g37-story-3.mp4"
+   ],
+   "storia_post": "2026-12/g37-post.mp4"
   }
  ],
  "orari": {
