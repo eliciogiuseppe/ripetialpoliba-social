@@ -799,6 +799,29 @@
     "2026-12/g40-story-3.mp4"
    ],
    "storia_post": "2026-12/g40-post.mp4"
+  },
+  {
+   "data": "2026-12-29",
+   "post": {
+    "tipo": "carosello",
+    "titolo": "C41 · Carosello Analisi 1: il dominio di una funzione, le 5 condizioni da controllare",
+    "immagini": [
+     "2026-12/c41-1.jpg",
+     "2026-12/c41-2.jpg",
+     "2026-12/c41-3.jpg",
+     "2026-12/c41-4.jpg",
+     "2026-12/c41-5.jpg",
+     "2026-12/c41-6.jpg",
+     "2026-12/c41-7.jpg"
+    ],
+    "caption": "Il dominio di una funzione in Analisi 1: le 5 condizioni da controllare sempre 📐\n\nPrima di limiti, derivate e grafico, guarda la funzione e cerca questi pezzi:\n1. Una frazione: il denominatore ≠ 0\n2. Una radice di indice pari: l'argomento ≥ 0\n3. Un logaritmo: l'argomento > 0\n4. Arcoseno o arcocoseno: l'argomento tra −1 e 1\n5. La x anche all'esponente, come f(x)^g(x): la base > 0\n\nPoi metti tutte le condizioni a sistema e tieni solo i punti che le rispettano insieme.\n\nNel post trovi l'esempio passo per passo, √(x − 1) / ln(3 − x), e 3 errori che costano punti: confondere ≥ e >, semplificare prima di trovare il dominio, scrivere ln(x²) = 2 ln x.\n\nSalvalo per il prossimo studio di funzione e mandalo a chi deve dare Analisi 1.\n\nSe un esercizio proprio non torna, su Ripeti al Poliba trovi un tutor di Analisi 1 che l'esame l'ha già passato. Lezioni individuali, online o in presenza. Link in bio.\n\n#poliba #politecnicodibari #analisi1 #matematica #ingegneria #sessioneesami"
+   },
+   "stories": [
+    "2026-12/g41-story-1.mp4",
+    "2026-12/g41-story-2.mp4",
+    "2026-12/g41-story-3.mp4"
+   ],
+   "storia_post": "2026-12/g41-post.mp4"
   }
  ],
  "orari": {
