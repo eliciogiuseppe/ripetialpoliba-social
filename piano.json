@@ -822,6 +822,29 @@
     "2026-12/g41-story-3.mp4"
    ],
    "storia_post": "2026-12/g41-post.mp4"
+  },
+  {
+   "data": "2026-12-30",
+   "post": {
+    "tipo": "carosello",
+    "titolo": "C42 · Carosello Fisica 1: il moto circolare uniforme, la forza centripeta non è una forza in più",
+    "immagini": [
+     "2026-12/c42-1.jpg",
+     "2026-12/c42-2.jpg",
+     "2026-12/c42-3.jpg",
+     "2026-12/c42-4.jpg",
+     "2026-12/c42-5.jpg",
+     "2026-12/c42-6.jpg",
+     "2026-12/c42-7.jpg"
+    ],
+    "caption": "Il moto circolare uniforme in Fisica 1: la forza centripeta non è una forza in più 🔄\n\n1. Le grandezze: periodo T, frequenza f = 1/T, velocità angolare ω = 2π/T e velocità v = ω r, sempre tangente alla circonferenza\n2. L'accelerazione: il modulo di v non cambia, la direzione sì. Per questo c'è un'accelerazione verso il centro: a = v²/r\n3. Le forze: fai il diagramma come sempre e scrivi che la somma delle forze verso il centro vale m v²/r\n\nNel post trovi l'esempio dell'auto in curva (velocità massima senza slittare: circa 71 km/h) e 3 errori che costano punti: la centripeta disegnata in più, la forza centrifuga, i giri al minuto non convertiti.\n\nSalvalo per il prossimo esercizio e mandalo a chi deve dare Fisica 1.\n\nSe un esercizio proprio non torna, su Ripeti al Poliba trovi un tutor di Fisica 1 che l'esame l'ha già passato. Lezioni individuali, online o in presenza. Link in bio.\n\n#poliba #politecnicodibari #fisica1 #fisica #ingegneria #sessioneesami"
+   },
+   "stories": [
+    "2026-12/g42-story-1.mp4",
+    "2026-12/g42-story-2.mp4",
+    "2026-12/g42-story-3.mp4"
+   ],
+   "storia_post": "2026-12/g42-post.mp4"
   }
  ],
  "orari": {
