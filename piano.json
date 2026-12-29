@@ -860,6 +860,21 @@
     "2026-12/g43-story-3.mp4"
    ],
    "storia_post": "2026-12/g43-post.mp4"
+  },
+  {
+   "data": "2027-01-01",
+   "post": {
+    "tipo": "foto",
+    "titolo": "C44 · Post Informatica per l'ingegneria: il conto alla rovescia in pseudocodice (Capodanno)",
+    "immagine": "2027-01/c44.jpg",
+    "caption": "Buon anno da Ripeti al Poliba! 🎆\n\nIl conto alla rovescia di stanotte, scritto in pseudocodice:\ni ← 10\nmentre i ≥ 1: scrivi i, poi i ← i − 1\nalla fine: scrivi «Buon anno!»\n\nSembra facile, ma 3 errori lo rovinano:\n1. «mentre i > 1»: ti fermi a 2, l'1 non arriva mai\n2. Dimentichi «i ← i − 1»: i resta 10 e il ciclo non finisce più\n3. Togli 1 prima di scrivere: il conto va da 9 a 0\n\nIl controllo che li scova: conta i giri e guarda il primo e l'ultimo valore. Da 10 a 1 sono 10 giri (ultimo − primo + 1), si parte da 10 e si arriva a 1. È tutto in pseudocodice: vale in qualsiasi linguaggio studi.\n\nSalvalo e mandalo a chi deve dare Informatica per l'ingegneria.\n\nSe un ciclo proprio non torna, su Ripeti al Poliba trovi un tutor di Informatica per l'ingegneria che l'esame l'ha già passato. Lezioni individuali, online o in presenza. Link in bio.\n\n#poliba #politecnicodibari #informatica #programmazione #ingegneria #sessioneesami"
+   },
+   "stories": [
+    "2027-01/g44-story-1.mp4",
+    "2027-01/g44-story-2.mp4",
+    "2027-01/g44-story-3.mp4"
+   ],
+   "storia_post": "2027-01/g44-post.mp4"
   }
  ],
  "orari": {
