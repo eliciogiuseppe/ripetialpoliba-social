@@ -875,6 +875,29 @@
     "2027-01/g44-story-3.mp4"
    ],
    "storia_post": "2027-01/g44-post.mp4"
+  },
+  {
+   "data": "2027-01-02",
+   "post": {
+    "tipo": "carosello",
+    "titolo": "C45 · Carosello Analisi 1: massimo e minimo assoluti su [a, b], i 3 candidati da controllare",
+    "immagini": [
+     "2027-01/c45-1.jpg",
+     "2027-01/c45-2.jpg",
+     "2027-01/c45-3.jpg",
+     "2027-01/c45-4.jpg",
+     "2027-01/c45-5.jpg",
+     "2027-01/c45-6.jpg",
+     "2027-01/c45-7.jpg"
+    ],
+    "caption": "Massimo e minimo assoluti in Analisi 1: su [a, b] i candidati sono 3 📐\n\nSe f è continua su un intervallo chiuso [a, b], il teorema di Weierstrass dice che massimo e minimo assoluti ci sono. Per trovarli, controlla:\n1. Gli estremi a e b\n2. I punti dentro (a, b) dove f′(x) = 0\n3. I punti dove f non è derivabile\n\nPoi calcola f in ogni candidato: il valore più grande è il massimo, il più piccolo il minimo.\n\nNel post trovi l'esempio passo per passo, f(x) = x³ − 3x su [−2, 3] (massimo 18 in x = 3, minimo −2 in x = −2 e x = 1), e 3 errori che costano punti: dimenticare gli estremi, tenere un candidato fuori dall'intervallo, saltare i punti dove f non è derivabile.\n\nSalvalo per il prossimo esercizio e mandalo a chi deve dare Analisi 1.\n\nSe un esercizio proprio non torna, su Ripeti al Poliba trovi un tutor di Analisi 1 che l'esame l'ha già passato. Lezioni individuali, online o in presenza. Link in bio.\n\n#poliba #politecnicodibari #analisi1 #matematica #ingegneria #sessioneesami"
+   },
+   "stories": [
+    "2027-01/g45-story-1.mp4",
+    "2027-01/g45-story-2.mp4",
+    "2027-01/g45-story-3.mp4"
+   ],
+   "storia_post": "2027-01/g45-post.mp4"
   }
  ],
  "orari": {
