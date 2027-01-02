@@ -937,6 +937,29 @@
     "2027-01/g47-story-3.mp4"
    ],
    "storia_post": "2027-01/g47-post.mp4"
+  },
+  {
+   "data": "2027-01-05",
+   "post": {
+    "tipo": "carosello",
+    "titolo": "C48 · Carosello Informatica per l'ingegneria: un ciclo dentro l'altro, i cicli annidati",
+    "immagini": [
+     "2027-01/c48-1.jpg",
+     "2027-01/c48-2.jpg",
+     "2027-01/c48-3.jpg",
+     "2027-01/c48-4.jpg",
+     "2027-01/c48-5.jpg",
+     "2027-01/c48-6.jpg",
+     "2027-01/c48-7.jpg"
+    ],
+    "caption": "Cicli annidati in Informatica per l'ingegneria: un ciclo dentro l'altro 🔁\n\n1. Il ciclo interno riparte da capo a ogni giro di quello esterno\n2. Quanti giri fa? Se il ciclo interno fa sempre gli stessi giri, moltiplica: 3 righe da 4 asterischi sono 3 × 4 = 12. Se dipende da i, somma: il triangolo da 1 a 4 asterischi fa 1 + 2 + 3 + 4 = 10 giri, non 16\n3. Per confrontare le coppie di un array, j parte da i + 1: così ogni coppia la controlli una volta sola\n\nNel post trovi l'esempio delle coppie uguali in a = [4, 7, 4, 1] (c = 1 con 6 confronti) e 2 errori che costano punti: il «vai a capo» con un rientro di troppo e j che parte da 0 (c = 6 invece di 1). È tutto in pseudocodice: vale in qualsiasi linguaggio studi.\n\nSalvalo per il prossimo esercizio e mandalo a chi deve dare Informatica per l'ingegneria.\n\nSe un ciclo proprio non torna, su Ripeti al Poliba trovi un tutor di Informatica per l'ingegneria che l'esame l'ha già passato. Lezioni individuali, online o in presenza. Link in bio.\n\n#poliba #politecnicodibari #informatica #programmazione #ingegneria #sessioneesami"
+   },
+   "stories": [
+    "2027-01/g48-story-1.mp4",
+    "2027-01/g48-story-2.mp4",
+    "2027-01/g48-story-3.mp4"
+   ],
+   "storia_post": "2027-01/g48-post.mp4"
   }
  ],
  "orari": {
